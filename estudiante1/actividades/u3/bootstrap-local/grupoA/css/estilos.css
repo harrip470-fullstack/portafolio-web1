@@ -1,0 +1,135 @@
+/*
+  Estilos propios de GearUp sobre Bootstrap 5.3.8 (local).
+  Paleta "gamer": fondo casi negro + acentos neon (morado/cian/rosa),
+  pensada para que combine con las imágenes locales generadas en /img.
+*/
+
+:root {
+  --gu-bg: #0e0f17;
+  --gu-bg-soft: #15172352;
+  --gu-card-bg: #171926;
+  --gu-border: #2b2e40;
+  --gu-purple: #a855f7;
+  --gu-cyan: #22d3ee;
+  --gu-pink: #ec4899;
+  --gu-text-muted: #9ca0b4;
+}
+
+/* Fondo global oscuro: lo hacemos nosotros porque el tema por defecto de
+   Bootstrap es claro y aquí todo el storytelling visual depende del contraste
+   neon-sobre-negro de las imágenes del carousel y las cards. */
+body {
+  background-color: var(--gu-bg);
+  color: #e7e8ef;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.text-accent { color: var(--gu-purple); }
+.bg-accent   { background-color: var(--gu-purple); color: #120a1a; }
+
+.btn-accent {
+  background-color: var(--gu-purple);
+  border-color: var(--gu-purple);
+  color: #120a1a;
+  font-weight: 600;
+}
+.btn-accent:hover {
+  background-color: var(--gu-cyan);
+  border-color: var(--gu-cyan);
+  color: #0a1a1c;
+}
+
+/* ===== Navbar ===== */
+.gamer-navbar {
+  background-color: rgba(14, 15, 23, 0.85);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--gu-border);
+}
+.gamer-navbar .nav-link {
+  color: #d4d6e2;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+}
+.gamer-navbar .nav-link:hover,
+.gamer-navbar .nav-link:focus {
+  color: var(--gu-cyan);
+}
+
+/* El navbar es fixed-top: compensamos su altura para que el carousel
+   no empiece tapado debajo de él. */
+body { padding-top: 56px; }
+
+/* ===== Carousel ===== */
+#carouselGamer .carousel-item img {
+  max-height: 560px;
+  object-fit: cover;
+}
+#carouselGamer .carousel-control-prev,
+#carouselGamer .carousel-control-next {
+  width: 5%;
+}
+
+/* ===== Sección / títulos ===== */
+.section-title {
+  font-weight: 700;
+  position: relative;
+}
+.section-title::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 3px;
+  margin: 0.6rem auto 0;
+  background: linear-gradient(90deg, var(--gu-purple), var(--gu-cyan));
+  border-radius: 3px;
+}
+
+/* ===== Cards de producto ===== */
+.gamer-card {
+  background-color: var(--gu-card-bg);
+  border: 1px solid var(--gu-border);
+  border-radius: 0.9rem;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.gamer-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gu-purple);
+  box-shadow: 0 10px 30px -12px rgba(168, 85, 247, 0.45);
+}
+.gamer-card .card-title { color: #f2f2f7; }
+.gamer-card .card-img-top { aspect-ratio: 4 / 3; object-fit: cover; }
+
+/* ===== Formulario de contacto ===== */
+.contact-section {
+  background-color: var(--gu-bg-soft);
+  border-top: 1px solid var(--gu-border);
+  border-bottom: 1px solid var(--gu-border);
+}
+.gamer-form .form-label { color: #c7c9d6; font-weight: 500; }
+.gamer-form .form-control,
+.gamer-form .form-select {
+  background-color: #11131d;
+  border: 1px solid var(--gu-border);
+  color: #e7e8ef;
+}
+.gamer-form .form-control:focus,
+.gamer-form .form-select:focus {
+  background-color: #11131d;
+  color: #e7e8ef;
+  border-color: var(--gu-purple);
+  box-shadow: 0 0 0 0.2rem rgba(168, 85, 247, 0.25);
+}
+
+/* ===== Footer ===== */
+.gamer-footer {
+  background-color: #0a0b11;
+  border-top: 1px solid var(--gu-border);
+}
+.gamer-footer h3 { color: #f2f2f7; }
+.footer-link {
+  color: var(--gu-text-muted);
+  text-decoration: none;
+}
+.footer-link:hover { color: var(--gu-cyan); }
+.footer-hr { border-color: var(--gu-border); opacity: 1; }

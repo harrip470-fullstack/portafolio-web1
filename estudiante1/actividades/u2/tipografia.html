@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Tipografía en CSS — Ejemplo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --tinta:    #FFFFFF;
+    --fondo:    #14161F;
+    --panel:    #1E212E;
+    --acento-1: #FF6B6B;
+    --acento-2: #4ECDC4;
+    --acento-3: #FFD93D;
+    --acento-4: #6C63FF;
+ 
+    --paso-1: 14px;
+    --paso-2: 18px;
+    --paso-3: 24px;
+    --paso-4: 34px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background: var(--fondo);
+    color: var(--tinta);
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+  h1 { font-size: 32px; }
+  h1 span { color: var(--acento-4); }
+  h2 {
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+  }
+  h2::before {
+    content: "";
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: var(--acento-4);
+  }
+  .explica { color: #B9BDCB; max-width: 640px; }
+  .panel { background: var(--panel); border-radius: 14px; padding: 20px; margin-top: 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+  .chip { background: #262A3B; border-radius: 10px; padding: 16px; }
+  .chip code { font-size: 12px; color: var(--acento-2); display: block; margin-top: 8px; }
+ 
+  /* --- familias --- */
+  .fam-sans  { font-family: Arial, sans-serif; }
+  .fam-serif { font-family: 'Times New Roman', serif; }
+  .fam-mono  { font-family: 'Consolas', monospace; }
+  .fam-disp  { font-family: 'Space Grotesk', sans-serif; font-weight: 700; }
+ 
+  /* --- escala tipográfica con variables --- */
+  .escala p { margin: 10px 0; }
+  .p1 { font-size: var(--paso-1); }
+  .p2 { font-size: var(--paso-2); }
+  .p3 { font-size: var(--paso-3); }
+  .p4 { font-size: var(--paso-4); font-weight: 700; }
+ 
+  /* --- interlineado y espaciado --- */
+  .lh-a { line-height: 1;   background:#262A3B; padding:12px; border-radius:8px; }
+  .lh-b { line-height: 1.8; background:#262A3B; padding:12px; border-radius:8px; margin-top:10px; }
+  .ls-a { letter-spacing: normal; }
+  .ls-b { letter-spacing: 4px; text-transform: uppercase; color: var(--acento-3); }
+ 
+  /* --- alineación --- */
+  .alin p { padding: 8px 0; border-bottom: 1px dashed #33384c; }
+ 
+  /* --- combinación editorial --- */
+  .editorial {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 26px;
+    color: var(--acento-1);
+  }
+</style>
+</head>
+<body>
+ 
+  <h1>Tipografía en <span>CSS</span></h1>
+  <p class="explica">Ejemplo práctico de las propiedades que controlan cómo se ve un texto en una página web.</p>
+ 
+  <h2>1. Escala tipográfica con variables</h2>
+  <p class="explica">En lugar de escribir tamaños sueltos en cada elemento, se definen "pasos" reutilizables con <code>:root</code>, por ejemplo <code>--paso-3: 24px</code>, y luego se usan con <code>font-size: var(--paso-3)</code>.</p>
+  <div class="panel escala">
+    <p class="p1">Paso 1 — 14px</p>
+    <p class="p2">Paso 2 — 18px</p>
+    <p class="p3">Paso 3 — 24px</p>
+    <p class="p4">Paso 4 — 34px</p>
+  </div>
+ 
+  <h2>2. Familias tipográficas (font-family)</h2>
+  <div class="panel grid">
+    <div class="chip fam-sans">Sans-serif<code>Arial</code></div>
+    <div class="chip fam-serif">Serif<code>Times New Roman</code></div>
+    <div class="chip fam-mono">Monospace<code>Consolas</code></div>
+    <div class="chip fam-disp">Google Font<code>Space Grotesk</code></div>
+  </div>
+ 
+  <h2>3. Interlineado (line-height) y espaciado (letter-spacing)</h2>
+  <div class="panel">
+    <p class="lh-a">Interlineado 1: las líneas de un párrafo largo quedan pegadas entre sí y cuesta más seguir la lectura renglón por renglón.</p>
+    <p class="lh-b">Interlineado 1.8: las líneas de un párrafo largo tienen más aire entre ellas, lo que facilita bastante la lectura.</p>
+    <p class="ls-a" style="margin-top:16px">letter-spacing normal</p>
+    <p class="ls-b">letter spacing amplio</p>
+  </div>
+ 
+  <h2>4. Alineación de texto (text-align)</h2>
+  <div class="panel alin">
+    <p style="text-align:left">Alineado a la izquierda</p>
+    <p style="text-align:center">Alineado al centro</p>
+    <p style="text-align:right">Alineado a la derecha</p>
+    <p style="text-align:justify">Justificado: la línea se estira para ocupar todo el ancho disponible, alineando el texto tanto por la izquierda como por la derecha, como en este párrafo.</p>
+  </div>
+ 
+  <h2>5. Combinando estilos: título editorial</h2>
+  <div class="panel">
+    <p class="editorial">"El buen diseño empieza por elegir bien las letras."</p>
+  </div>
+ 
+</body>
+</html>
+ 

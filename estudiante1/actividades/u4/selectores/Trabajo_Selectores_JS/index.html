@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda de Periféricos Gamer</title>
+    <!-- Vinculamos el archivo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. getElementById -->
+    <h1 id="titulo-principal">PERIFERICOS GAMER</h1>
+
+    <!-- 2. getElementsByClassName -->
+    <div class="producto-tarjeta">
+       
+        <img src="imagenes/Teclado gamer.webp" alt="Teclado Mecánico" class="imagen-periferico">
+        <p class="descripcion-prod">Teclado Razer Gaming</p>
+    </div>
+
+    <div class="producto-tarjeta">
+       
+        <img src="imagenes/viper pro 3.webp" alt="Mouse Gamer" class="imagen-periferico">
+        <p class="descripcion-prod">Mouse Gamer VIPER PRO V3 16000 DPI</p>
+    </div>
+
+    <!-- 3. getElementsByTagName -->
+    <ul>
+        <li>Audífonos 7.1 Surround</li>
+        <li>Alfombrilla XL RGB</li>
+    </ul>
+
+    <!-- 4. getElementsByName -->
+    <form>
+        <label>Método de pago:</label><br>
+        <input type="radio" name="pago" value="tarjeta" checked> Tarjeta
+        <input type="radio" name="pago" value="efectivo"> Efectivo
+    </form>
+
+    <br>
+    <!-- Botón único para disparar el script -->
+    <button id="btn-accion">Aplicar Selectores</button>
+
+    <!-- Vinculamos el archivo JS -->
+    <script src="script.js"></script>
+</body>
+</html>

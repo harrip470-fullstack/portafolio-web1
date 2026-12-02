@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harrison Tong Romero | Portafolio</title>
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">Portafolio Web I</a>
+            <a href="../index.html" class="btn btn-outline-light">Volver al inicio</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <div class="avatar">HT</div>
+            <p class="etiqueta">PORTAFOLIO INDIVIDUAL</p>
+            <h1>Harrison <span>Tong Romero</span></h1>
+            <p class="descripcion">
+                Estudiante de Ingeniería de Sistemas de la Universidad del Valle.
+                En este portafolio presento las actividades realizadas durante
+                el semestre en Desarrollo Web I.
+            </p>
+            <a href="https://github.com/harrip470-fullstack"
+               target="_blank" rel="noopener" class="btn btn-primary">Mi GitHub</a>
+        </div>
+    </header>
+
+    <main class="container py-5">
+
+        <h2>Mis actividades</h2>
+        <p>Explora los trabajos realizados en cada unidad.</p>
+
+        <div class="d-flex flex-wrap gap-2 my-4">
+            <button class="btn btn-outline-light" data-unidad="todas">Todas</button>
+            <button class="btn btn-outline-light" data-unidad="1">Unidad 1</button>
+            <button class="btn btn-outline-light" data-unidad="2">Unidad 2</button>
+            <button class="btn btn-outline-light" data-unidad="3">Unidad 3</button>
+            <button class="btn btn-outline-light" data-unidad="4">Unidad 4</button>
+            <button class="btn btn-outline-light" data-unidad="5">Unidad 5</button>
+        </div>
+
+        <section class="unidad py-4" data-seccion="1">
+            <h2>Unidad 1 - Fundamentos de la Web</h2>
+            <div class="row g-4 mt-2" id="unidad1"></div>
+        </section>
+
+        <section class="unidad py-4" data-seccion="2">
+            <h2>Unidad 2 - HTML y CSS</h2>
+            <div class="row g-4 mt-2" id="unidad2"></div>
+        </section>
+
+        <section class="unidad py-4" data-seccion="3">
+            <h2>Unidad 3 - Bootstrap</h2>
+            <div class="row g-4 mt-2" id="unidad3"></div>
+        </section>
+
+        <section class="unidad py-4" data-seccion="4">
+            <h2>Unidad 4 - JavaScript</h2>
+            <div class="row g-4 mt-2" id="unidad4"></div>
+        </section>
+
+        <section class="unidad py-4" data-seccion="5">
+            <h2>Unidad 5 - Git y GitHub</h2>
+            <div class="row g-4 mt-2" id="unidad5"></div>
+        </section>
+
+    </main>
+
+    <footer class="text-center py-4">
+        <p>Harrison Tong Romero</p>
+        <p>Desarrollo Web I - Universidad del Valle</p>
+        <p>Gestión 2026</p>
+    </footer>
+
+    <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/script.js"></script>
+    <script src="actividades.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Desarrollo Web I</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Portafolio Web I</a>
+            <div>
+                <a class="text-light me-3" href="#integrantes">Integrantes</a>
+                <a class="text-light" href="#asignatura">Asignatura</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <p class="etiqueta">UNIVALLE - GESTIÓN 2026</p>
+            <h1>Portafolio de <span>Desarrollo Web I</span></h1>
+            <p class="descripcion">
+                Trabajos, investigaciones y prácticas realizadas durante
+                el semestre de Ingeniería de Sistemas.
+            </p>
+            <a href="#integrantes" class="btn btn-primary">Explorar portafolios</a>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section id="integrantes" class="py-5">
+            <h2 class="titulo-seccion">Integrantes del grupo</h2>
+
+            <div class="row g-4 mt-3">
+                <div class="col-md-6">
+                    <article class="tarjeta-estudiante h-100">
+                        <div class="avatar">HT</div>
+                        <p class="etiqueta">ESTUDIANTE 01</p>
+                        <h3>Harrison Tong Romero</h3>
+                        <p>Ingeniería de Sistemas</p>
+                        <a href="estudiante1/index.html" class="btn btn-primary">Ver portafolio</a>
+                        <a href="https://github.com/harrip470-fullstack" target="_blank" rel="noopener" class="btn btn-outline-light">GitHub</a>
+                    </article>
+                </div>
+
+                <div class="col-md-6">
+                    <article class="tarjeta-estudiante h-100">
+                        <div class="avatar">AP</div>
+                        <p class="etiqueta">ESTUDIANTE 02</p>
+                        <h3>Andrea Aracely Perez Villagomez</h3>
+                        <p>Ingeniería de Sistemas</p>
+                        <a href="estudiante2/index.html" class="btn btn-primary">Ver portafolio</a>
+                        <a href="https://github.com/Andrea16036" target="_blank" rel="noopener" class="btn btn-outline-light">GitHub</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="asignatura" class="py-5">
+            <h2 class="titulo-seccion">Sobre la asignatura</h2>
+            <p>Durante el semestre aprendimos a crear, diseñar y publicar páginas web utilizando diferentes tecnologías.</p>
+
+            <div class="tecnologias">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Bootstrap</span>
+                <span>JavaScript</span>
+                <span>Git</span>
+                <span>GitHub</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center py-4">
+        <p>Universidad del Valle - Desarrollo Web I</p>
+        <p>Docente: Edwin Aguilar Verduguez</p>
+        <p>Gestión 2026</p>
+    </footer>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

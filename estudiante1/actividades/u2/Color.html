@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Color en CSS — Ejemplo</title>
+<style>
+  :root {
+    --tinta:      #FFFFFF;
+    --fondo:      #14161F;
+    --panel:      #1E212E;
+    --acento-1:   #FF6B6B;
+    --acento-2:   #4ECDC4;
+    --acento-3:   #FFD93D;
+    --acento-4:   #6C63FF;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background: var(--fondo);
+    color: var(--tinta);
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+  h1 { font-size: 32px; }
+  h1 span { color: var(--acento-2); }
+  h2 {
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+  }
+  h2::before {
+    content: "";
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: var(--acento-2);
+  }
+  .explica { color: #B9BDCB; max-width: 640px; }
+  .panel {
+    background: var(--panel);
+    border-radius: 14px;
+    padding: 20px;
+    margin-top: 16px;
+  }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+  .chip {
+    border-radius: 10px;
+    padding: 16px;
+    text-align: center;
+    background: #262A3B;
+  }
+  .chip .swatch { height: 40px; border-radius: 8px; margin-bottom: 10px; }
+  .chip code { font-size: 12px; color: #B9BDCB; }
+ 
+  /* --- Sección: variables de color --- */
+  .swatch.v1 { background: var(--acento-1); }
+  .swatch.v2 { background: var(--acento-2); }
+  .swatch.v3 { background: var(--acento-3); }
+  .swatch.v4 { background: var(--acento-4); }
+ 
+  /* --- Sección: notaciones --- */
+  .swatch.n1 { background: teal; }
+  .swatch.n2 { background: #FF8C42; }
+  .swatch.n3 { background: rgb(255, 107, 107); }
+  .swatch.n4 { background: hsl(174, 60%, 55%); }
+  .swatch.n5 { background: rgba(108, 99, 255, 0.45); }
+ 
+  /* --- Sección: texto / fondo / borde / sombra --- */
+  .demo-texto   { color: var(--acento-3); font-weight: bold; font-size: 18px; }
+  .demo-fondo   { background: var(--acento-4); padding: 14px; border-radius: 8px; }
+  .demo-borde   { border: 3px dashed var(--acento-2); padding: 14px; border-radius: 8px; }
+  .demo-sombra  { background: var(--panel); padding: 14px; border-radius: 8px; box-shadow: 0 0 22px var(--acento-1); }
+ 
+  /* --- Sección: degradados --- */
+  .franja { height: 56px; border-radius: 10px; margin-bottom: 12px; }
+  .franja.lineal { background: linear-gradient(90deg, var(--acento-4), var(--acento-2)); }
+  .franja.radial { background: radial-gradient(circle, var(--acento-3), var(--acento-1)); }
+ 
+  /* --- Sección: accesibilidad / contraste --- */
+  .par-contraste { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .malo  { background: #FFD93D; color: #FFF6D2; padding: 14px; border-radius: 8px; }
+  .bueno { background: #FFD93D; color: #3A2E00; padding: 14px; border-radius: 8px; }
+ 
+  /* --- Sección: interactividad --- */
+  .btn {
+    background: var(--acento-4);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.15s;
+  }
+  .btn:hover  { background: var(--acento-1); transform: translateY(-2px); }
+  .btn:focus  { outline: 3px solid var(--acento-3); }
+</style>
+</head>
+<body>
+ 
+  <h1>Color en <span>CSS</span></h1>
+  <p class="explica">Ejemplo práctico de cómo se define y se aplica el color en una página web.</p>
+ 
+  <h2>1. Variables de color (custom properties)</h2>
+  <p class="explica">En vez de repetir un código de color en todo el archivo, se puede declarar una sola vez dentro de <code>:root</code> con <code>--nombre</code> y reutilizarla con <code>var(--nombre)</code>. Así, si se cambia el valor en un solo lugar, cambia en toda la página.</p>
+  <div class="panel grid">
+    <div class="chip"><div class="swatch v1"></div><code>--acento-1</code></div>
+    <div class="chip"><div class="swatch v2"></div><code>--acento-2</code></div>
+    <div class="chip"><div class="swatch v3"></div><code>--acento-3</code></div>
+    <div class="chip"><div class="swatch v4"></div><code>--acento-4</code></div>
+  </div>
+ 
+  <h2>2. Distintas formas de escribir un color</h2>
+  <div class="panel grid">
+    <div class="chip"><div class="swatch n1"></div><code>teal</code></div>
+    <div class="chip"><div class="swatch n2"></div><code>#FF8C42</code></div>
+    <div class="chip"><div class="swatch n3"></div><code>rgb(255,107,107)</code></div>
+    <div class="chip"><div class="swatch n4"></div><code>hsl(174,60%,55%)</code></div>
+    <div class="chip"><div class="swatch n5"></div><code>rgba(108,99,255,.45)</code></div>
+  </div>
+ 
+  <h2>3. Color aplicado a texto, fondo, borde y sombra</h2>
+  <div class="panel">
+    <p class="demo-texto">color: cambia el color del texto.</p>
+    <p class="demo-fondo">background: cambia el color de fondo.</p>
+    <p class="demo-borde">border-color: cambia el color del borde.</p>
+    <p class="demo-sombra">box-shadow: agrega un resplandor de color alrededor del elemento.</p>
+  </div>
+ 
+  <h2>4. Degradados (gradient)</h2>
+  <div class="panel">
+    <div class="franja lineal"></div>
+    <code>linear-gradient(90deg, morado, turquesa)</code>
+    <div class="franja radial" style="margin-top:16px"></div>
+    <code>radial-gradient(circle, amarillo, coral)</code>
+  </div>
+ 
+  <h2>5. Accesibilidad: contraste de color</h2>
+  <p class="explica">El mismo color de fondo puede ser legible o no según el color del texto que se combine con él.</p>
+  <div class="panel par-contraste">
+    <div class="malo">Bajo contraste: cuesta leer este texto.</div>
+    <div class="bueno">Buen contraste: se lee con facilidad.</div>
+  </div>
+ 
+  <h2>6. Color e interactividad</h2>
+  <div class="panel">
+    <button class="btn">Presióname</button>
+  </div>
+ 
+</body>
+</html>
+ 
+
