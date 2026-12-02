@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es" data-theme="claro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Portafolio académico de Andrea Aracely Pérez Villagómez. Actividades y proyectos de Programación Web I en Univalle.">
+  <title>Andrea Pérez · Portafolio de Programación Web</title>
+  <link rel="icon" href="assets/icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos.css">
+  <script defer src="actividades.js"></script>
+  <script defer src="portafolio.js"></script>
+</head>
+<body>
+  <a href="#actividades" class="skip-link">Saltar a las actividades</a>
+  <header class="header" id="inicio">
+    <div class="header-inner wrap">
+      <a class="brand" href="#inicio" aria-label="Andrea Pérez, inicio">
+        <span class="monogram" aria-hidden="true">A.</span>
+        <span>Andrea Pérez</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#actividades">Actividades</a>
+        <a class="nav-about" href="#sobre-mi">Sobre mí</a>
+      </nav>
+      <button class="icon-button theme-toggle" id="tema" type="button" aria-label="Activar tema oscuro" title="Cambiar tema">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.7 14a8.7 8.7 0 0 1-10.7-10.7A8.8 8.8 0 1 0 20.7 14Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M19 5l-1.4 1.4M6.4 17.6 5 19"/></svg>
+      </button>
+    </div>
+  </header>
+  <div class="reading-line" aria-hidden="true"><span id="progreso"></span></div>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="titulo">
+      <div class="hero-copy">
+        <p class="eyebrow">Portafolio académico</p>
+        <h1 id="titulo">Mi recorrido por la <em>programación web.</em></h1>
+        <p class="hero-intro">Soy Andrea Pérez, estudiante de Ingeniería de Sistemas Informáticos en Univalle. Aquí reúno lo que investigué, diseñé y programé en Programación Web I.</p>
+        <a class="button button-primary" href="#actividades">Explorar mis actividades</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <img src="assets/portada.webp" alt="" width="1280" height="960" fetchpriority="high">
+        <span class="hero-note">Programación Web I · Univalle</span>
+      </div>
+    </section>
+
+    <div class="wrap stats">
+      <p><strong id="total-unidades">5</strong><span>unidades</span></p>
+      <p><strong id="total-actividades">24</strong><span>actividades</span></p>
+      <p><span class="stats-track">HTML, CSS, Bootstrap, JavaScript y Git</span></p>
+    </div>
+
+    <section id="actividades" class="collection wrap" aria-labelledby="coleccion-titulo">
+      <div class="section-heading">
+        <div>
+          <h2 id="coleccion-titulo">Mis actividades</h2>
+          <p>Explora las prácticas, investigaciones y proyectos de cada unidad.</p>
+        </div>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.2"/><path d="m16 16 4.2 4.2"/></svg>
+          <label class="sr-only" for="buscar">Buscar por actividad o tema</label>
+          <input type="search" id="buscar" placeholder="Buscar actividad o tema…" autocomplete="off">
+        </div>
+      </div>
+      <div id="filtros" class="filters" role="group" aria-label="Filtrar por unidad"></div>
+      <div class="collection-status"><p id="resultado" role="status" aria-live="polite"></p><button id="limpiar" type="button" class="text-button" hidden>Limpiar filtros</button></div>
+      <div id="trabajos"></div>
+      <noscript><p>Activa JavaScript para usar el buscador, los filtros y las fichas de actividades.</p></noscript>
+    </section>
+
+    <section class="about wrap" id="sobre-mi" aria-labelledby="sobre-titulo">
+      <div class="about-card">
+        <div class="about-mark" aria-hidden="true">ap<span>.</span></div>
+        <div>
+          <p class="eyebrow">Sobre mí</p>
+          <h2 id="sobre-titulo">Andrea Aracely Pérez Villagómez</h2>
+          <p>Estudio Ingeniería de Sistemas Informáticos en la Universidad Privada del Valle, en Santa Cruz. En esta materia pasé de crear mis primeras páginas en HTML a programar interacciones con JavaScript y colaborar en GitHub.</p>
+          <a class="button button-secondary" href="https://github.com/Andrea16036" target="_blank" rel="noopener noreferrer">Mi perfil de GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <p>Andrea Pérez <span>·</span> Programación Web I</p>
+    <a href="../index.html">Portafolio grupal</a>
+    <a href="#inicio">Volver al inicio</a>
+  </footer>
+
+  <dialog id="detalle" class="detail" aria-labelledby="detalle-titulo">
+    <div class="detail-top">
+      <p class="eyebrow" id="detalle-unidad"></p>
+      <form method="dialog"><button type="submit" id="cerrar" class="icon-button" aria-label="Cerrar actividad" autofocus><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></form>
+    </div>
+    <h2 id="detalle-titulo"></h2>
+    <p class="detail-description" id="detalle-descripcion"></p>
+    <p class="credits" id="detalle-creditos" hidden></p>
+    <div class="detail-actions" id="detalle-acciones"></div>
+    <div id="vista-demo" class="demo" hidden></div>
+    <section id="evidencias" class="evidence" aria-labelledby="evidencias-titulo" hidden>
+      <div class="evidence-header">
+        <h3 id="evidencias-titulo">Evidencias</h3>
+        <div class="gallery-nav" id="galeria-controles">
+          <button type="button" id="anterior" class="icon-button" aria-label="Evidencia anterior"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+          <button type="button" id="siguiente" class="icon-button" aria-label="Siguiente evidencia"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <figure>
+        <a id="evidencia-enlace" target="_blank" rel="noopener noreferrer"><img id="evidencia-imagen" alt=""></a>
+        <figcaption id="evidencia-caption" aria-live="polite"></figcaption>
+      </figure>
+    </section>
+  </dialog>
+</body>
+</html>
