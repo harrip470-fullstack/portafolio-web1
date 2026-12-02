@@ -16,7 +16,7 @@ Docente: Edwin Aguilar Verduguez
 
 Portafolio académico que reúne las actividades, investigaciones y prácticas realizadas durante el semestre en la materia de Programación Web I.
 
-Cada integrante cuenta con su propio portafolio individual.
+Cada integrante cuenta con su propio portafolio individual, donde presenta los trabajos realizados durante las cinco unidades de la materia.
 
 ## Unidades
 
@@ -54,3 +54,13 @@ Cada integrante cuenta con su propio portafolio individual.
 ## Ejecución
 
 Abrir el archivo index.html desde un navegador web para acceder a la página principal y a los portafolios individuales.
+
+## Enlaces del proyecto
+
+Repositorio de GitHub:
+
+https://github.com/harrip470-fullstack/portafolio-web1
+
+Sitio web publicado mediante GitHub Pages:
+
+https://harrip470-fullstack.github.io/portafolio-web1/
