@@ -1,0 +1,67 @@
+/* ===================================================
+   Estilos propios del trabajo "Studio Ghibli"
+   Se cargan DESPUES de bootstrap.min.css para poder
+   sobreescribir solo lo necesario.
+   =================================================== */
+
+:root {
+    --ghibli-verde: #4c7854;
+    --ghibli-verde-oscuro: #2f4a35;
+    --ghibli-dorado: #e8c468;
+}
+
+body {
+    font-family: "Segoe UI", Verdana, sans-serif;
+}
+
+/* Navbar y footer comparten el mismo color verde bosque */
+.bg-ghibli {
+    background-color: var(--ghibli-verde-oscuro);
+}
+
+/* Seccion principal (hero) con imagen de fondo local */
+.hero-section {
+    background-image: linear-gradient(rgba(47, 74, 53, 0.65), rgba(47, 74, 53, 0.65)),
+                       url("../img/ghibli-1-bosque.jpg");
+    background-size: cover;
+    background-position: center;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+
+.titulo-seccion {
+    color: var(--ghibli-verde-oscuro);
+    font-weight: 700;
+}
+
+/* Boton principal con la paleta del tema */
+.btn-ghibli {
+    background-color: var(--ghibli-verde);
+    color: #fff;
+    border: none;
+}
+
+.btn-ghibli:hover {
+    background-color: var(--ghibli-verde-oscuro);
+    color: var(--ghibli-dorado);
+}
+
+/* Enlaces del footer */
+.footer-link {
+    color: #e9ecef;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    color: var(--ghibli-dorado);
+    text-decoration: underline;
+}
+
+/* Cards con un pequeno realce al pasar el mouse */
+.card {
+    transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}

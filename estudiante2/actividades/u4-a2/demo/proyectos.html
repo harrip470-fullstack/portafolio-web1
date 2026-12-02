@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Perfil profesional de Carlos Andrés Pérez Eulate, M.Sc. — Ingeniero Civil">
+  <title>Proyectos | Carlos Andrés Pérez Eulate</title>
+  <!-- Bootstrap 5 e íconos (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Tipografías: Poppins (títulos) e Inter (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap">
+  <!-- Estilos propios (archivo separado) -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <!-- ===== Menú de navegación (igual en todas las páginas) ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-perfil sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">C. A. Pérez Eulate</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+              aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-person-vcard"></i> Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="perfil.html"><i class="bi bi-person-badge"></i> Perfil</a></li>
+          <li class="nav-item"><a class="nav-link" href="experiencia.html"><i class="bi bi-briefcase"></i> Experiencia</a></li>
+          <li class="nav-item"><a class="nav-link" href="formacion.html"><i class="bi bi-mortarboard"></i> Formación</a></li>
+          <li class="nav-item"><a class="nav-link" href="proyectos.html"><i class="bi bi-kanban"></i> Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="referencias.html"><i class="bi bi-people"></i> Referencias</a></li>
+        </ul>
+        <button id="btnTema" class="btn btn-sm btn-outline-light ms-lg-3 mt-2 mt-lg-0" type="button">Oscuro</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="encabezado encabezado-proyectos">
+    <!-- Ícono decorativo distinto en cada página -->
+    <i class="bi bi-kanban icono-encabezado" aria-hidden="true"></i>
+    <div class="container">
+      <h1>Proyectos personales y profesionales</h1>
+      <p class="subtitulo mb-0">Automatización con IA, conferencias, normalización técnica y publicaciones</p>
+    </div>
+  </header>
+
+  <main class="container my-5">
+    <div id="filtros" class="btn-group flex-wrap mb-4" role="group" aria-label="Filtrar proyectos">
+      <button class="btn btn-outline-primary btn-filtro activo" type="button" data-filtro="todos">Todos</button>
+      <button class="btn btn-outline-primary btn-filtro" type="button" data-filtro="ia">Python e IA</button>
+      <button class="btn btn-outline-primary btn-filtro" type="button" data-filtro="conferencia">Conferencias</button>
+      <button class="btn btn-outline-primary btn-filtro" type="button" data-filtro="norma">Normas y publicaciones</button>
+    </div>
+    <p class="small text-muted">Mostrando <strong id="cantidadProyectos">6</strong> proyecto(s).</p>
+
+    <div id="gridProyectos" class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+      <div class="col proyecto" data-categoria="ia">
+        <div class="card h-100 tarjeta-proyecto">
+          <img src="img/proyecto-python-ia.svg" class="card-img-top" alt="Ilustración del proyecto Automatización de RAM Elements con Python e IA">
+          <div class="card-body">
+            <span class="badge text-bg-light border mb-2">2026</span>
+            <h3 class="card-title h6">Automatización de RAM Elements con Python e IA</h3>
+            <p class="card-text small">Webinar internacional sobre la API de Python de RAM Elements.</p>
+          </div>
+          <div class="card-footer bg-transparent border-0">
+            <button class="btn btn-sm btn-primary btn-detalle" type="button"
+                    data-titulo="Automatización de RAM Elements con Python e IA" data-detalle="Webinar internacional en español sobre la API de Python de RAM Elements y la generación de scripts con Claude para modelar, analizar, diseñar, generar planillas y aplicar cargas sísmicas.">Ver más</button>
+          </div>
+        </div>
+      </div>
+      <div class="col proyecto" data-categoria="ia">
+        <div class="card h-100 tarjeta-proyecto">
+          <img src="img/proyecto-mcp.svg" class="card-img-top" alt="Ilustración del proyecto Servidor MCP para RAM Elements">
+          <div class="card-body">
+            <span class="badge text-bg-light border mb-2">2026</span>
+            <h3 class="card-title h6">Servidor MCP para RAM Elements</h3>
+            <p class="card-text small">Conexión de Claude con RAM Elements.</p>
+          </div>
+          <div class="card-footer bg-transparent border-0">
+            <button class="btn btn-sm btn-primary btn-detalle" type="button"
+                    data-titulo="Servidor MCP para RAM Elements" data-detalle="Conexión de Claude con RAM Elements para modelar y analizar estructuras directamente desde lenguaje natural.">Ver más</button>
+          </div>
+        </div>
+      </div>
+      <div class="col proyecto" data-categoria="conferencia">
+        <div class="card h-100 tarjeta-proyecto">
+          <img src="img/proyecto-conferencia.svg" class="card-img-top" alt="Ilustración del proyecto Webinar: Diseño estructural a la velocidad de la IA">
+          <div class="card-body">
+            <span class="badge text-bg-light border mb-2">Sucre, 2026</span>
+            <h3 class="card-title h6">Webinar: Diseño estructural a la velocidad de la IA</h3>
+            <p class="card-text small">Estructuras generadas en vivo con IA.</p>
+          </div>
+          <div class="card-footer bg-transparent border-0">
+            <button class="btn btn-sm btn-primary btn-detalle" type="button"
+                    data-titulo="Webinar: Diseño estructural a la velocidad de la IA" data-detalle="Estructuras generadas en vivo con Claude y una herramienta sísmica según la NBDS 2023.">Ver más</button>
+          </div>
+        </div>
+      </div>
+      <div class="col proyecto" data-categoria="conferencia">
+        <div class="card h-100 tarjeta-proyecto">
+          <img src="img/proyecto-conferencia.svg" class="card-img-top" alt="Ilustración del proyecto Seminario ACI UPB y UMSS">
+          <div class="card-body">
+            <span class="badge text-bg-light border mb-2">Cochabamba, nov. 2026</span>
+            <h3 class="card-title h6">Seminario ACI UPB y UMSS</h3>
+            <p class="card-text small">Ponencia sobre automatización estructural.</p>
+          </div>
+          <div class="card-footer bg-transparent border-0">
+            <button class="btn btn-sm btn-primary btn-detalle" type="button"
+                    data-titulo="Seminario ACI UPB y UMSS" data-detalle="Ponencia: Evolución del paradigma de la automatización estructural. De Python a la inteligencia artificial con RAM Elements.">Ver más</button>
+          </div>
+        </div>
+      </div>
+      <div class="col proyecto" data-categoria="norma">
+        <div class="card h-100 tarjeta-proyecto">
+          <img src="img/proyecto-norma.svg" class="card-img-top" alt="Ilustración del proyecto Normalización técnica en Bolivia">
+          <div class="card-body">
+            <span class="badge text-bg-light border mb-2">Actual</span>
+            <h3 class="card-title h6">Normalización técnica en Bolivia</h3>
+            <p class="card-text small">Comités de normas de estructuras metálicas y hormigón.</p>
+          </div>
+          <div class="card-footer bg-transparent border-0">
+            <button class="btn btn-sm btn-primary btn-detalle" type="button"
+                    data-titulo="Normalización técnica en Bolivia" data-detalle="Miembro del Comité Técnico de la Norma Boliviana de Diseño de Estructuras Metálicas (CTNBDEM) y del Consejo Permanente de la Norma Boliviana de Hormigón Estructural.">Ver más</button>
+          </div>
+        </div>
+      </div>
+      <div class="col proyecto" data-categoria="norma">
+        <div class="card h-100 tarjeta-proyecto">
+          <img src="img/proyecto-geotecnia.svg" class="card-img-top" alt="Ilustración del proyecto Publicaciones en geotecnia">
+          <div class="card-body">
+            <span class="badge text-bg-light border mb-2">2001 – 2003</span>
+            <h3 class="card-title h6">Publicaciones en geotecnia</h3>
+            <p class="card-text small">10 artículos publicados.</p>
+          </div>
+          <div class="card-footer bg-transparent border-0">
+            <button class="btn btn-sm btn-primary btn-detalle" type="button"
+                    data-titulo="Publicaciones en geotecnia" data-detalle="10 artículos publicados sobre asentamientos en fundaciones, estabilización de taludes y riesgos por deslizamientos en Bolivia.">Ver más</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="mt-5">
+      <h2 class="h5">Artículos destacados</h2>
+      <ol class="small">
+        <li>"Análisis de asentamientos en fundaciones superficiales" — Revista Geotecnia, 2003.</li>
+        <li>"Estabilización de taludes por medio de una cortina de pilotes".</li>
+        <li>"Estudios hacia el inventario de daños, riesgos y costos por deslizamientos en Bolivia" — III Simposio Panamericano de Deslizamientos, Cartagena, Colombia, 2001.</li>
+      </ol>
+    </section>
+
+    <!-- Modal de Bootstrap: su contenido lo cambia JavaScript -->
+    <div class="modal fade" id="modalProyecto" tabindex="-1" aria-labelledby="modalTitulo" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5" id="modalTitulo">Proyecto</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body" id="modalCuerpo"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== Pie de página ===== -->
+  <footer class="py-4 mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <span>&copy; <span id="anio">2026</span> Carlos Andrés Pérez Eulate, M.Sc.</span>
+      <span>Trabajo de Programación Web — Manipulación del DOM con JavaScript</span>
+    </div>
+  </footer>
+
+  <button id="btnArriba" class="btn btn-warning rounded-circle shadow" type="button" aria-label="Volver arriba">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- JavaScript: Bootstrap + archivos propios (separados del HTML) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/proyectos.js"></script>
+</body>
+</html>

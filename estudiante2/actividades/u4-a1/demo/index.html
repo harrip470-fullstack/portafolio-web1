@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buscador de Hechizos de Hogwarts</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="contenedor">
+
+    <div class="banner">
+      <svg class="icono-banner" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true">
+        <path d="M32 6 L37 26 L57 26 L41 38 L46 58 L32 46 L18 58 L23 38 L7 26 L27 26 Z" fill="#c9a227"/>
+      </svg>
+      <h1 id="titulo">Buscador de Hechizos</h1>
+    </div>
+    <p class="subtitulo">Busca un hechizo por nombre o filtra por categoría</p>
+
+    <input type="text" id="buscador" placeholder="Escribe un hechizo, por ejemplo: Lumos">
+
+    <p id="contador">Cargando hechizos...</p>
+    <p id="stats-categorias" class="stats-categorias">Calculando categorías...</p>
+
+    <div class="filtros">
+      <label><input type="radio" name="categoria" value="todos" checked> Todos</label>
+      <label><input type="radio" name="categoria" value="encantamientos"> Encantamientos</label>
+      <label><input type="radio" name="categoria" value="defensa"> Defensa</label>
+      <label><input type="radio" name="categoria" value="utilidad"> Utilidad</label>
+    </div>
+
+    <!--
+      La lista arranca VACIA: script.js crea cada tarjeta de hechizo
+      con document.createElement, para que el buscador sea dinámico
+      y no solo HTML fijo escrito a mano.
+    -->
+    <ul id="lista-hechizos"></ul>
+
+    <div class="agregar">
+      <h2>Agregar un hechizo nuevo</h2>
+      <div class="agregar-controles">
+        <input type="text" id="nuevo-nombre" placeholder="Nombre del hechizo" maxlength="30">
+        <input type="text" id="nuevo-efecto" placeholder="Qué hace" maxlength="60">
+        <select id="nueva-categoria">
+          <option value="encantamientos">Encantamiento</option>
+          <option value="defensa">Defensa</option>
+          <option value="utilidad">Utilidad</option>
+        </select>
+        <button id="btn-agregar" type="button">Agregar hechizo</button>
+      </div>
+    </div>
+
+    <p class="footer">Proyecto de investigación — Selectores del DOM en JavaScript</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+/* ===================================================
+   Estilos propios - Album "El joven mago"
+   Basado en el ejemplo Album de Bootstrap 5.3, adaptado
+   con una paleta magica oscura (verde esmeralda y dorado).
+   Se carga DESPUES de bootstrap.min.css.
+   =================================================== */
+
+:root {
+    --magia-dorado: #d4af37;
+    --magia-verde: #1f4037;
+}
+
+body {
+    font-family: "Segoe UI", Verdana, sans-serif;
+}
+
+.navbar-brand {
+    font-size: 1.15rem;
+}
+
+/* Las imagenes de las cards mantienen una altura uniforme */
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Boton principal con la paleta magica */
+.btn-primary {
+    --bs-btn-bg: var(--magia-verde);
+    --bs-btn-border-color: var(--magia-verde);
+    --bs-btn-hover-bg: #16302a;
+    --bs-btn-hover-border-color: #16302a;
+}
+
+.card {
+    transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}

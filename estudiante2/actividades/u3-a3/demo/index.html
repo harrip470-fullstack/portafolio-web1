@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Album de un joven mago - Trabajo Programacion Web</title>
+
+    <!-- Bootstrap 5.3.8 en local (adaptado del ejemplo "Album" de Bootstrap) -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- ===================== HEADER + NAVBAR ===================== -->
+    <header data-bs-theme="dark">
+        <div class="collapse text-bg-dark" id="navbarInfo">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-8 col-md-7 py-4">
+                        <h4>Sobre este album</h4>
+                        <p class="text-body-secondary">
+                            Una recopilacion de las obras de la saga de un joven mago: los
+                            siete libros originales, el spin-off de las criaturas magicas
+                            y la obra de teatro que continua la historia.
+                        </p>
+                    </div>
+                    <div class="col-sm-4 offset-md-1 py-4">
+                        <h4>Datos academicos</h4>
+                        <ul class="list-unstyled text-body-secondary mb-0">
+                            <li><strong>Estudiante:</strong> Andrea Aracely Perez Villagomez</li>
+                            <li><strong>Materia:</strong> Programacion Web</li>
+                            <li><strong>Universidad:</strong> UNIVALLE</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar navbar-dark bg-dark shadow-sm">
+            <div class="container">
+                <a href="#inicio" class="navbar-brand d-flex align-items-center">
+                    <span class="me-2" aria-hidden="true"></span>
+                    <strong>El album del joven mago</strong>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarInfo" aria-controls="navbarInfo"
+                        aria-expanded="false" aria-label="Mostrar informacion">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="inicio">
+
+        <!-- ===================== INTRO ===================== -->
+        <section class="py-5 text-center container">
+            <div class="row py-lg-5">
+                <div class="col-lg-6 col-md-8 mx-auto">
+                    <h1 class="fw-light">Album de la saga</h1>
+                    <p class="lead text-body-secondary">
+                        Un recorrido ilustrado por los libros y obras que siguen la
+                        historia de un joven mago, desde su primer dia en la escuela
+                        de magia hasta su legado como adulto.
+                    </p>
+                    <p>
+                        <a href="#galeria" class="btn btn-primary my-2">Ver el album</a>
+                        <a href="#navbarInfo" class="btn btn-secondary my-2" data-bs-toggle="collapse">Datos del trabajo</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== ALBUM: GRILLA DE 9 TARJETAS ===================== -->
+        <div class="album py-5 bg-body-tertiary" id="galeria">
+            <div class="container">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+
+                    <!-- 1 -->
+                    <div class="col">
+                        <article class="card shadow-sm h-100">
+                            <img src="img/hp-1-castillo.jpg" class="card-img-top" alt="Castillo magico de noche">
+                            <div class="card-body">
+                                <h5 class="card-title">La piedra filosofal</h5>
+                                <p class="card-text">
+                                    Un niño descubre que es un mago y comienza su primer
+                                    año en una escuela de magia, donde hace sus primeros
+                                    amigos y enfrenta su primer gran misterio.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-secondary">Ver</button>
+                                        <button type="button" class="btn btn-sm btn-outline-secondary">Reseña</button>
+                                    </div>
+                                    <small class="text-body-secondary">1997</small>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- 2 -->
+                    <div class="col">
+                        <article class="card shadow-sm h-100">
+                            <img src="img/hp-2-lechuza.jpg" class="card-img-top" alt="Lechuza volando bajo la luna">
+                            <div class="card-body">
+                                <h5 class="card-title">La camara secreta</h5>
+                                <p class="card-text">
+                                    En su segundo año, mensajes escritos en las paredes del
+                                    castillo anuncian un peligro oculto que solo el
+                                    protagonista parece poder resolver.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-secondary">Ver</button>
+                                        <button type="button" class="btn btn-sm btn-outline-secondary">Reseña</button>
+                                    </div>
+                                    <small class="text-body-secondary">1998</small>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- 3 -->
+                    <div class="col">
+                        <article class="card shadow-sm h-100">
+                            <img src="img/hp-3-bosque.jpg" class="card-img-top" alt="Bosque encantado con niebla">
+                            <div class="card-body">
+                                <h5 class="card-title">El prisionero de Azkaban</h5>
+                                <p class="card-text">
+                                    Un fugitivo de la prision magica anda suelto y el
+                                    bosque que rodea la escuela guarda secretos sobre el
+                                    pasado de la familia del protagonista.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-secondary">Ver</button>
+                                        <button type="button" class="btn btn-sm btn-outline-secondary">Reseña</button>
+                                    </div>
+                                    <small class="text-body-secondary">1999</small>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- 4 -->
+                    <div class="col">
+                        <article class="card shadow-sm h-100">
+                            <img src="img/hp-5-quidditch.jpg" class="card-img-top" alt="Siluetas volando en el cielo nocturno">
+                            <div class="card-body">
+                                <h5 class="card-title">El caliz de fuego</h5>
+                                <p class="card-text">
+                                    Un gran torneo magico reune a varias escuelas en
+                                    pruebas cada vez mas peligrosas, mientras algo oscuro
+                                    comienza a reorganizarse en las sombras.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-secondary">Ver</button>
+                                        <button type="button" class="btn btn-sm btn-outline-secondary">Reseña</button>
+                                    </div>
+                                    <small class="text-body-secondary">2000</small>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- 5 -->
+                    <div class="col">
+                        <article class="card shadow-sm h-100">
+                            <img src="img/hp-7-torre.jpg" class="card-img-top" alt="Torre al atardecer">
+                            <div class="card-body">
+                                <h5 class="card-title">La Orden del Fenix</h5>
+                                <p class="card-text">
+                                    Mientras el mundo magico se niega a ver el peligro que
+                                    se avecina, un grupo secreto se organiza para resistir
+                                    desde las sombras de una vieja torre.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-secondary">Ver</button>
+                                        <button type="button" class="btn btn-sm btn-outline-secondary">Reseña</button>
+                                    </div>
+                                    <small class="text-body-secondary">2003</small>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- 6 -->
+                    <div class="col">
+                        <article class="card shadow-sm h-100">
+                            <img src="img/hp-6-pociones.jpg" class="card-img-top" alt="Mesa de pociones con calderos">
+                            <div class="card-body">
+                                <h5 class="card-title">El misterio del principe</h5>
+                                <p class="card-text">
+                                    Un viejo libro de pociones con anotaciones misteriosas
+                                    marca el ultimo año tranquilo antes de la guerra que
+                                    se aproxima.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-secondary">Ver</button>
+                                        <button type="button" class="btn btn-sm btn-outline-secondary">Reseña</button>
+                                    </div>
+                                    <small class="text-body-secondary">2005</small>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- 7 -->
+                    <div class="col">
+                        <article class="card shadow-sm h-100">
+                            <img src="img/hp-4-anden.jpg" class="card-img-top" alt="Anden de tren con vapor">
+                            <div class="card-body">
+                                <h5 class="card-title">Las reliquias de la muerte</h5>
+                                <p class="card-text">
+                                    El viaje final: el protagonista deja la seguridad de
+                                    la escuela para enfrentar la ultima batalla contra el
+                                    mago oscuro.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-secondary">Ver</button>
+                                        <button type="button" class="btn btn-sm btn-outline-secondary">Reseña</button>
+                                    </div>
+                                    <small class="text-body-secondary">2007</small>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- 8 -->
+                    <div class="col">
+                        <article class="card shadow-sm h-100">
+                            <img src="img/hp-8-criaturas.jpg" class="card-img-top" alt="Criaturas fantasticas en un claro">
+                            <div class="card-body">
+                                <h5 class="card-title">Animales fantasticos y donde encontrarlos</h5>
+                                <p class="card-text">
+                                    Un spin-off centrado en un experto en criaturas magicas
+                                    que llega a una gran ciudad con un maletin lleno de
+                                    sorpresas.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-secondary">Ver</button>
+                                        <button type="button" class="btn btn-sm btn-outline-secondary">Reseña</button>
+                                    </div>
+                                    <small class="text-body-secondary">Spin-off</small>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- 9 -->
+                    <div class="col">
+                        <article class="card shadow-sm h-100">
+                            <img src="img/hp-9-teatro.jpg" class="card-img-top" alt="Escenario de teatro con reflectores">
+                            <div class="card-body">
+                                <h5 class="card-title">El legado maldito</h5>
+                                <p class="card-text">
+                                    Años despues, los hijos de los antiguos protagonistas
+                                    cargan con el peso de las decisiones de sus padres, en
+                                    una obra de teatro en dos partes.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-secondary">Ver</button>
+                                        <button type="button" class="btn btn-sm btn-outline-secondary">Reseña</button>
+                                    </div>
+                                    <small class="text-body-secondary">Obra de teatro</small>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="text-body-secondary py-5">
+        <div class="container">
+            <p class="float-end mb-1"><a href="#inicio">Volver arriba</a></p>
+            <p class="mb-1">
+                Album basado en el ejemplo "Album" de Bootstrap 5.3, adaptado con
+                tema propio para un trabajo de Programacion Web.
+            </p>
+            <p class="mb-0">
+                Estudiante: Andrea Aracely Perez Villagomez &middot; Materia: Programacion Web &middot;
+                Universidad: UNIVALLE &middot; Gestion 2026
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5.3.8 JS en local -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

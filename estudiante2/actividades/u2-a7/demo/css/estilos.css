@@ -1,0 +1,39 @@
+/* Estilos generales (se usan en todas las páginas) */
+
+body {
+  font-family: 'Nunito', Arial, sans-serif;
+  background-color: #FFFBF7;   /* crema */
+  color: #3D3552;              /* ciruela oscuro */
+  margin: 0;
+  padding: 30px;
+}
+
+h1 {
+  font-family: 'Poppins', Arial, sans-serif;
+  text-align: center;
+}
+
+h2 {
+  font-family: 'Poppins', Arial, sans-serif;
+  color: #8B6CC7;              /* lavanda fuerte */
+  margin-top: 40px;
+}
+
+.subtitulo {
+  text-align: center;
+}
+
+.menu {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.menu a {
+  display: inline-block;
+  background-color: #D7C4F0;   /* lavanda pastel */
+  color: #3D3552;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 20px;
+  text-decoration: none;       /* quita el subrayado */
+}
