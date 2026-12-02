@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Perfil profesional | Carlos Mendoza</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/estilos.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav
+        class="navbar navbar-expand-lg navbar-dark container"
+        aria-label="Navegación principal"
+      >
+        <a class="navbar-brand fw-bold" href="index.html"
+          ><span class="logo-mark">CM</span> Carlos Mendoza</a
+        ><button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+          aria-controls="menu"
+          aria-expanded="false"
+          aria-label="Mostrar menú"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="perfil.html"
+                >Perfil</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="experiencia.html">Experiencia</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="formacion.html">Formación</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="proyectos.html">Proyectos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="referencias.html">Referencias</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <main class="container py-5">
+      <div class="page-heading">
+        <p class="eyebrow">QUIÉN SOY</p>
+        <h1>Perfil profesional</h1>
+        <p>
+          Una mirada a mis fortalezas, mi forma de trabajar y mis intereses
+          tecnológicos.
+        </p>
+      </div>
+      <div class="row g-4 mt-1">
+        <div class="col-lg-7">
+          <article class="surface-panel">
+            <h2 class="h3">Sobre mí</h2>
+            <p>
+              Me interesa transformar necesidades reales en herramientas
+              digitales sencillas. Disfruto aprender nuevas tecnologías,
+              trabajar en equipo y organizar proyectos con objetivos claros.
+            </p>
+            <p>
+              Mis áreas de interés son el desarrollo frontend, la administración
+              de bases de datos y el diseño de experiencias accesibles.
+            </p>
+            <div class="alert alert-info mb-0" role="note">
+              Objetivo profesional: crear soluciones web eficientes que aporten
+              valor a las personas.
+            </div>
+          </article>
+        </div>
+        <div class="col-lg-5">
+          <aside class="surface-panel">
+            <h2 class="h4">Mi enfoque de trabajo</h2>
+            <ol class="pretty-list">
+              <li>Escuchar el problema.</li>
+              <li>Diseñar una solución.</li>
+              <li>Construir y probar.</li>
+              <li>Mejorar con opiniones de usuarios.</li>
+            </ol>
+          </aside>
+        </div>
+      </div>
+      <section class="mt-5">
+        <div
+          class="d-flex justify-content-between align-items-end flex-wrap gap-2"
+        >
+          <div>
+            <p class="eyebrow">COMPETENCIAS</p>
+            <h2 class="h3">Habilidades destacadas</h2>
+          </div>
+          <button
+            class="btn btn-outline-primary"
+            id="btnResaltar"
+            type="button"
+          >
+            Resaltar HTML
+          </button>
+        </div>
+        <div class="row g-3 mt-2">
+          <div class="col-md-4">
+            <div class="skill-card" id="tarjetaHTML">
+              <div class="skill-symbol">&lt;/&gt;</div>
+              <h3 class="h5">HTML y CSS</h3>
+              <p>Maquetación semántica y diseños adaptables.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="skill-card" id="tarjetaEventos">
+              <div class="skill-symbol">{ }</div>
+              <h3 class="h5">JavaScript</h3>
+              <p>Interactividad y manipulación del DOM.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="skill-card">
+              <div class="skill-symbol">DB</div>
+              <h3 class="h5">Bases de datos</h3>
+              <p>Organización y consulta de información.</p>
+            </div>
+          </div>
+        </div>
+        <p class="small text-secondary mt-3">
+          Mueve el mouse sobre la tarjeta JavaScript para comprobar el evento
+          <code>mouseover</code>.
+        </p>
+        <div class="surface-panel mt-4">
+          <h3 class="h5">Tres maneras de escuchar eventos</h3>
+          <button
+            class="btn btn-outline-dark mb-3"
+            type="button"
+            onclick="mostrarBienvenida()"
+          >
+            Mostrar bienvenida (onclick)
+          </button>
+          <p id="mensajeBienvenida" class="small" aria-live="polite">
+            Presiona el botón para ver el mensaje.
+          </p>
+          <hr />
+          <label for="campoNombre" class="form-label fw-semibold"
+            >Escribe tu nombre para recibir un saludo</label
+          ><input
+            id="campoNombre"
+            class="form-control"
+            placeholder="Tu nombre"
+            autocomplete="off"
+          />
+          <p id="saludoPersonalizado" class="mt-3 mb-0" aria-live="polite">
+            Tu saludo aparecerá aquí.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">© 2026 Carlos Mendoza · Sitio de demostración</div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

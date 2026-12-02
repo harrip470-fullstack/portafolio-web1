@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Proyectos profesionales | Carlos Mendoza</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/estilos.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav
+        class="navbar navbar-expand-lg navbar-dark container"
+        aria-label="Navegación principal"
+      >
+        <a class="navbar-brand fw-bold" href="index.html"
+          ><span class="logo-mark">CM</span> Carlos Mendoza</a
+        ><button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+          aria-controls="menu"
+          aria-expanded="false"
+          aria-label="Mostrar menú"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="perfil.html">Perfil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="experiencia.html">Experiencia</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="formacion.html">Formación</a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="proyectos.html"
+                >Proyectos</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="referencias.html">Referencias</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <main class="container py-5">
+      <div class="page-heading">
+        <p class="eyebrow">SOLUCIONES CREATIVAS</p>
+        <h1>Proyectos personales y profesionales</h1>
+        <p>Ejemplos de aplicaciones que resuelven necesidades cotidianas.</p>
+      </div>
+      <section class="row g-4 mt-2">
+        <div class="col-md-6 col-lg-4">
+          <article class="project-card">
+            <div class="project-art art-one">
+              <span>01 / WEB</span><strong>Gestión de tareas</strong>
+            </div>
+            <div class="p-4">
+              <h2 class="h5">Organizador de actividades</h2>
+              <p>
+                Interfaz para registrar pendientes y llevar un control de
+                tareas.
+              </p>
+              <span class="badge bg-primary-subtle text-primary-emphasis"
+                >JavaScript</span
+              >
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="project-card">
+            <div class="project-art art-two">
+              <span>02 / REDES</span><strong>Panel de red</strong>
+            </div>
+            <div class="p-4">
+              <h2 class="h5">Panel de dispositivos</h2>
+              <p>Página demostrativa para visualizar equipos de una red.</p>
+              <span class="badge bg-info-subtle text-info-emphasis"
+                >HTML / CSS</span
+              >
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="project-card">
+            <div class="project-art art-three">
+              <span>03 / DATOS</span><strong>Catálogo digital</strong>
+            </div>
+            <div class="p-4">
+              <h2 class="h5">Catálogo de productos</h2>
+              <p>
+                Organización de productos en tarjetas con información clara.
+              </p>
+              <span class="badge bg-success-subtle text-success-emphasis"
+                >Bootstrap</span
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="surface-panel mt-5">
+        <p class="eyebrow">DEMOSTRACIÓN DOM 6</p>
+        <h2 class="h3">Agrega un proyecto a la lista</h2>
+        <p class="text-secondary">
+          Escribe un proyecto. JavaScript creará un elemento nuevo y permitirá
+          eliminar el último agregado.
+        </p>
+        <div class="row g-2">
+          <div class="col-md-7">
+            <label for="nombreProyecto" class="visually-hidden"
+              >Nombre del proyecto</label
+            ><input
+              id="nombreProyecto"
+              class="form-control"
+              placeholder="Ejemplo: página de restaurante"
+            />
+          </div>
+          <div class="col-md-5 d-flex gap-2">
+            <button
+              class="btn btn-primary flex-fill"
+              id="btnAgregar"
+              type="button"
+            >
+              Agregar</button
+            ><button
+              class="btn btn-outline-danger flex-fill"
+              id="btnEliminar"
+              type="button"
+            >
+              Eliminar último
+            </button>
+          </div>
+        </div>
+        <ul id="listaProyectos" class="list-group mt-3" aria-live="polite">
+          <li class="list-group-item">
+            Portafolio profesional con HTML, CSS y JavaScript
+          </li>
+        </ul>
+        <p class="small text-secondary mt-2 mb-0" id="estadoProyectos">
+          Agrega un proyecto para probar el DOM.
+        </p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        © 2026 Carlos Mendoza · Proyectos ficticios de uso académico
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

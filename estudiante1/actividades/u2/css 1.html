@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Etiqueta style para colocar reglas CSS -->
+    <style>
+
+        /* Selector por nombre de etiqueta */
+        table {
+            background-color: rgb(40, 119, 38);
+        }
+
+        input {
+            color: rgb(50, 199, 204);
+            background-color: rgb(22, 140, 145);
+        }
+
+        /* Selector por identificador */
+        #title1 {
+            background-color: rgb(119, 204, 50);
+            color: aliceblue;
+        }
+
+        #title2 {
+            background-color: cornflowerblue;
+            color: aliceblue;
+        }
+
+        #Poema1 {
+            color: aliceblue;
+        }
+
+        #selector1 {
+            color: aliceblue;
+        }
+
+        /* Selector por clase */
+        .ojos {
+            color: rgb(45, 236, 103);
+        }
+
+        .clase {
+            color: aliceblue;
+        }
+
+
+       
+        /* ESTILOS DEL FORMULARIO */
+       
+
+        /* Selector por ID */
+        #nombre {
+            background-color: rgb(119, 204, 50);
+            color: black;
+        }
+
+        /* Selector por CLASS */
+        .correo {
+            background-color: cornflowerblue;
+            color: white;
+        }
+
+        /* Selector por nombre de etiqueta */
+        textarea {
+            background-color: rgb(220, 220, 220);
+            color: black;
+            border: 2px solid rgb(40, 119, 38);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- CSS en el HTML -->
+    <!--
+    1: Utilizando el atributo style
+    2: Utilizando la etiqueta style
+    -->
+
+    <h2 style="color: rgb(60, 175, 108); background-color: rgb(113, 197, 87);">
+        Incluyendo CSS al html
+    </h2>
+
+    <h3 style="color: rgb(104, 167, 109); background-color: rgb(93, 165, 115);">
+        Tabla de poemas
+    </h3>
+
+    <table border="1">
+
+        <tr>
+            <td id="title1">
+                Poemas
+            </td>
+
+            <td id="title2">
+                Selector
+            </td>
+        </tr>
+
+        <tr>
+            <td id="Poema1">
+                Mis pasos en esta calle<br>
+                Resuenan<br>
+                En otra calle<br>
+                Donde<br>
+                Oigo mis pasos<br>
+                Pasar en esta calle<br>
+                Donde<br>
+                Sólo es real la niebla
+            </td>
+
+            <td id="selector1">
+                Selector por id (Poema1)
+            </td>
+        </tr>
+
+        <tr>
+            <td class="ojos">
+                Todavía tengo casi todos mis dientes<br>
+                casi todos mis cabellos y poquísimas canas<br>
+                puedo hacer y deshacer el amor<br>
+                trepar una escalera de dos en dos<br>
+                y correr cuarenta metros detrás del ómnibus<br>
+                o sea que no debería sentirme viejo<br>
+                pero el grave problema es que antes<br>
+                no me fijaba en estos detalles.
+            </td>
+
+            <td class="clase">
+                Selector por clase (ojos)
+            </td>
+        </tr>
+
+    </table>
+
+    <br>
+
+    <table border="1">
+
+        <tr>
+            <td>1</td>
+            <td>2</td>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>2</td>
+        </tr>
+
+    </table>
+
+    <br>
+
+    
+    <input type="text" value="Texto Ejemplo">
+    <br>
+
+    <input type="text" value="Otro Input">
+    <br>
+
+    <input type="text" value="Otro Input">
+    <br>
+
+
+    
+    <!-- FORMULARIO  -->
+    
+
+    <h2>Formulario</h2>
+
+    <form>
+
+        <!-- Input tipo TEXT, seleccionado por ID -->
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" placeholder="Escribe tu nombre">
+
+        <br><br>
+
+        <!-- Input tipo EMAIL, seleccionado por CLASS -->
+        <label for="correo">Correo:</label>
+        <input type="email" class="correo" id="correo" placeholder="Escribe tu correo">
+
+        <br><br>
+
+        <!-- Textarea seleccionado por nombre de etiqueta -->
+        <label for="mensaje">Mensaje:</label>
+        <br>
+
+        <textarea id="mensaje" rows="5" cols="40" placeholder="Escribe tu mensaje"></textarea>
+
+        <br><br>
+
+        <input type="submit" value="Enviar">
+
+    </form>
+
+</body>
+
+</html>

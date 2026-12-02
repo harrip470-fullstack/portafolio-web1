@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Iconografía en HTML y CSS — Ejemplo</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+  :root {
+    --tinta:    #FFFFFF;
+    --fondo:    #14161F;
+    --panel:    #1E212E;
+    --acento-1: #FF6B6B;
+    --acento-2: #4ECDC4;
+    --acento-3: #FFD93D;
+    --acento-4: #6C63FF;
+ 
+    --icono-chico:  18px;
+    --icono-medio:  30px;
+    --icono-grande: 46px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background: var(--fondo);
+    color: var(--tinta);
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+  h1 { font-size: 32px; }
+  h1 span { color: var(--acento-1); }
+  h2 {
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+  }
+  h2::before {
+    content: "";
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: var(--acento-1);
+  }
+  .explica { color: #B9BDCB; max-width: 640px; }
+  .panel { background: var(--panel); border-radius: 14px; padding: 20px; margin-top: 16px; }
+  .fila { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 14px; }
+ 
+  /* --- 1. tamaño con variables --- */
+  .i-chico  { font-size: var(--icono-chico);  color: var(--acento-2); }
+  .i-medio  { font-size: var(--icono-medio);  color: var(--acento-3); }
+  .i-grande { font-size: var(--icono-grande); color: var(--acento-1); }
+ 
+  /* --- 2. botones con ícono --- */
+  .btn-icono {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--acento-4); color: white; border: none;
+    padding: 11px 20px; border-radius: 30px; font-size: 15px;
+    cursor: pointer; transition: background .25s, transform .15s;
+  }
+  .btn-icono:hover { background: var(--acento-1); transform: translateY(-2px); }
+ 
+  /* --- 3. tarjetas con ícono --- */
+  .tarjeta {
+    background: #262A3B; border-radius: 12px; padding: 18px;
+    text-align: center; flex: 1 1 130px;
+  }
+  .tarjeta i { display: block; font-size: 28px; margin-bottom: 8px; }
+  .tarjeta.fb i { color: #6C9CFF; }
+  .tarjeta.ig i { color: #FF6BAA; }
+  .tarjeta.wa i { color: #4ECDC4; }
+  .tarjeta.mail i { color: var(--acento-3); }
+ 
+  /* --- 4. SVG en línea --- */
+  .svg-icono { width: 42px; height: 42px; }
+  .relleno { fill: var(--acento-4); }
+  .contorno { fill: none; stroke: var(--acento-2); stroke-width: 2; }
+ 
+  /* --- 5. interactividad en ícono suelto --- */
+  .i-like { font-size: 30px; color: #555; cursor: pointer; transition: color .2s, transform .2s; }
+  .i-like:hover { color: var(--acento-1); transform: scale(1.2); }
+</style>
+</head>
+<body>
+ 
+  <h1>Iconografía en <span>HTML/CSS</span></h1>
+  <p class="explica">Ejemplo práctico de cómo se incorporan y se estilizan íconos en una página web.</p>
+ 
+  <h2>1. Tamaño de ícono con variables CSS</h2>
+  <p class="explica">Un ícono de fuente (como los de Font Awesome) se comporta como texto: su tamaño se controla con <code>font-size</code> y su color con <code>color</code>. Aquí los tamaños vienen de variables en <code>:root</code>.</p>
+  <div class="panel fila">
+    <i class="fa-solid fa-heart i-chico"></i>
+    <i class="fa-solid fa-heart i-medio"></i>
+    <i class="fa-solid fa-heart i-grande"></i>
+  </div>
+ 
+  <h2>2. Íconos dentro de botones</h2>
+  <div class="panel fila">
+    <button class="btn-icono"><i class="fa-solid fa-magnifying-glass"></i> Buscar</button>
+    <button class="btn-icono"><i class="fa-solid fa-bell"></i> Notificaciones</button>
+    <button class="btn-icono"><i class="fa-solid fa-download"></i> Descargar</button>
+  </div>
+ 
+  <h2>3. Íconos en tarjetas (redes / contacto)</h2>
+  <div class="panel grid">
+    <div class="tarjeta fb"><i class="fa-brands fa-facebook"></i>Facebook</div>
+    <div class="tarjeta ig"><i class="fa-brands fa-instagram"></i>Instagram</div>
+    <div class="tarjeta wa"><i class="fa-brands fa-whatsapp"></i>WhatsApp</div>
+    <div class="tarjeta mail"><i class="fa-solid fa-envelope"></i>Correo</div>
+  </div>
+ 
+  <h2>4. Ícono SVG en línea (fill y stroke)</h2>
+  <div class="panel fila">
+    <svg class="svg-icono relleno" viewBox="0 0 24 24">
+      <path d="M12 21s-6.7-4.35-9.3-8.2C1 10.3 1.8 6.9 4.7 5.6 7 4.6 9.3 5.7 12 8.3c2.7-2.6 5-3.7 7.3-2.7 2.9 1.3 3.7 4.7 2 7.2C18.7 16.65 12 21 12 21z"/>
+    </svg>
+    <svg class="svg-icono contorno" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M8 12l3 3 6-6"/>
+    </svg>
+    <p class="explica" style="margin:0">Izquierda: <code>fill</code> (relleno sólido). Derecha: <code>stroke</code> (solo contorno) — algo que una imagen PNG no permite cambiar con CSS.</p>
+  </div>
+ 
+  <h2>5. Ícono con interactividad (hover)</h2>
+  <div class="panel">
+    <i class="fa-regular fa-heart i-like"></i>
+    <span class="explica" style="margin-left:10px">Pasa el mouse sobre el corazón.</span>
+  </div>
+ 
+</body>
+</html>
+ 
