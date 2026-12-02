@@ -1,86 +1,241 @@
 
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Harrison Tong Romero | Portafolio</title>
+
+    <title>Harrison Tong | Portafolio Web</title>
+
     <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
-    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="estilos.css">
 </head>
+
 <body>
 
-    <nav class="navbar navbar-dark">
-        <div class="container">
-            <a class="navbar-brand" href="../index.html">Portafolio Web I</a>
-            <a href="../index.html" class="btn btn-outline-light">Volver al inicio</a>
-        </div>
-    </nav>
+    <header class="cabecera">
+        <nav class="contenedor navegacion">
 
-    <header class="hero">
-        <div class="container">
-            <div class="avatar">HT</div>
-            <p class="etiqueta">PORTAFOLIO INDIVIDUAL</p>
-            <h1>Harrison <span>Tong Romero</span></h1>
-            <p class="descripcion">
-                Estudiante de Ingeniería de Sistemas de la Universidad del Valle.
-                En este portafolio presento las actividades realizadas durante
-                el semestre en Desarrollo Web I.
-            </p>
-            <a href="https://github.com/harrip470-fullstack"
-               target="_blank" rel="noopener" class="btn btn-primary">Mi GitHub</a>
-        </div>
+            <a href="../index.html" class="marca">HT.</a>
+
+            <div class="menu">
+                <a href="../index.html">Inicio</a>
+                <a href="#trabajos">Actividades</a>
+                <a href="https://github.com/harrip470-fullstack"
+                   target="_blank" rel="noopener">GitHub</a>
+            </div>
+
+        </nav>
     </header>
 
-    <main class="container py-5">
+    <main class="contenedor">
 
-        <h2>Mis actividades</h2>
-        <p>Explora los trabajos realizados en cada unidad.</p>
+        <!-- Presentacion personal -->
 
-        <div class="d-flex flex-wrap gap-2 my-4">
-            <button class="btn btn-outline-light" data-unidad="todas">Todas</button>
-            <button class="btn btn-outline-light" data-unidad="1">Unidad 1</button>
-            <button class="btn btn-outline-light" data-unidad="2">Unidad 2</button>
-            <button class="btn btn-outline-light" data-unidad="3">Unidad 3</button>
-            <button class="btn btn-outline-light" data-unidad="4">Unidad 4</button>
-            <button class="btn btn-outline-light" data-unidad="5">Unidad 5</button>
-        </div>
+        <section class="presentacion">
 
-        <section class="unidad py-4" data-seccion="1">
-            <h2>Unidad 1 - Fundamentos de la Web</h2>
-            <div class="row g-4 mt-2" id="unidad1"></div>
+            <div class="presentacion-texto">
+
+                <p class="texto-superior">
+                    PORTAFOLIO ACADÉMICO / 2026
+                </p>
+
+                <h1>Harrison Tong Romero.</h1>
+
+                <h2>Estudiante de Ingeniería de Sistemas</h2>
+
+                <p class="descripcion">
+                    Una recopilación de los trabajos, prácticas y proyectos
+                    que desarrollé durante el semestre en Programación Web I
+                    de la Universidad del Valle.
+                </p>
+
+                <a href="#trabajos" class="boton-principal">
+                    Explorar trabajos
+                </a>
+
+            </div>
+
+            <!-- Proyecto destacado -->
+
+            <div class="destacado">
+
+                <span class="rotulo">
+                    PROYECTO DESTACADO
+                </span>
+
+                <article class="proyecto-destacado">
+
+                    <a href="https://harrysweb.infinityfreeapp.com/"
+                       target="_blank" rel="noopener">
+
+                        <img src="capturas/nocturna.png"
+                             alt="Proyecto web NOCTURNA Halloween">
+
+                    </a>
+
+                    <div class="detalle-destacado">
+
+                        <h3>NOCTURNA — Halloween</h3>
+
+                        <p>HTML / CSS / JavaScript</p>
+
+                        <a href="https://harrysweb.infinityfreeapp.com/"
+                           target="_blank" rel="noopener">
+                            Visitar proyecto &#8599;
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
         </section>
 
-        <section class="unidad py-4" data-seccion="2">
-            <h2>Unidad 2 - HTML y CSS</h2>
-            <div class="row g-4 mt-2" id="unidad2"></div>
+        <!-- Informacion del portafolio -->
+
+        <section class="resumen">
+
+            <div>
+                <strong>22</strong>
+                <span>Actividades</span>
+            </div>
+
+            <div>
+                <strong>05</strong>
+                <span>Unidades</span>
+            </div>
+
+            <div>
+                <strong>2026</strong>
+                <span>Gestión académica</span>
+            </div>
+
         </section>
 
-        <section class="unidad py-4" data-seccion="3">
-            <h2>Unidad 3 - Bootstrap</h2>
-            <div class="row g-4 mt-2" id="unidad3"></div>
-        </section>
+        <!-- Actividades -->
 
-        <section class="unidad py-4" data-seccion="4">
-            <h2>Unidad 4 - JavaScript</h2>
-            <div class="row g-4 mt-2" id="unidad4"></div>
-        </section>
+        <section id="trabajos" class="trabajos">
 
-        <section class="unidad py-4" data-seccion="5">
-            <h2>Unidad 5 - Git y GitHub</h2>
-            <div class="row g-4 mt-2" id="unidad5"></div>
+            <div class="encabezado-trabajos">
+
+                <p class="texto-superior">MI RECORRIDO ACADÉMICO</p>
+
+                <h2>Trabajos del semestre</h2>
+
+                <p>
+                    Explora las actividades realizadas en cada unidad.
+                </p>
+
+            </div>
+
+            <!-- Filtros -->
+
+            <div class="filtros">
+
+                <button class="filtro active"
+                        data-unidad="todas">Todas</button>
+
+                <button class="filtro"
+                        data-unidad="1">Unidad 1</button>
+
+                <button class="filtro"
+                        data-unidad="2">Unidad 2</button>
+
+                <button class="filtro"
+                        data-unidad="3">Unidad 3</button>
+
+                <button class="filtro"
+                        data-unidad="4">Unidad 4</button>
+
+                <button class="filtro"
+                        data-unidad="5">Unidad 5</button>
+
+            </div>
+
+            <section class="unidad" data-seccion="1">
+
+                <h2 class="titulo-unidad">
+                    <span>01.</span> Fundamentos de la Web
+                </h2>
+
+                <div id="unidad1" class="row g-4"></div>
+
+            </section>
+
+            <section class="unidad" data-seccion="2">
+
+                <h2 class="titulo-unidad">
+                    <span>02.</span> HTML y CSS
+                </h2>
+
+                <div id="unidad2" class="row g-4"></div>
+
+            </section>
+
+            <section class="unidad" data-seccion="3">
+
+                <h2 class="titulo-unidad">
+                    <span>03.</span> Bootstrap
+                </h2>
+
+                <div id="unidad3" class="row g-4"></div>
+
+            </section>
+
+            <section class="unidad" data-seccion="4">
+
+                <h2 class="titulo-unidad">
+                    <span>04.</span> JavaScript
+                </h2>
+
+                <div id="unidad4" class="row g-4"></div>
+
+            </section>
+
+            <section class="unidad" data-seccion="5">
+
+                <h2 class="titulo-unidad">
+                    <span>05.</span> Git y GitHub
+                </h2>
+
+                <div id="unidad5" class="row g-4"></div>
+
+            </section>
+
         </section>
 
     </main>
 
-    <footer class="text-center py-4">
-        <p>Harrison Tong Romero</p>
-        <p>Desarrollo Web I - Universidad del Valle</p>
-        <p>Gestión 2026</p>
+    <footer class="pie-pagina">
+
+        <div class="contenedor contenido-pie">
+
+            <div>
+                <h3>HT.</h3>
+                <p>Harrison Tong Romero</p>
+                <p>Programación Web I — UNIVALLE</p>
+            </div>
+
+            <div>
+                <a href="../index.html">Volver al inicio</a>
+
+                <a href="https://github.com/harrip470-fullstack"
+                   target="_blank" rel="noopener">
+                    Mi perfil de GitHub
+                </a>
+            </div>
+
+        </div>
+
     </footer>
 
     <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
     <script src="../js/script.js"></script>
     <script src="actividades.js"></script>
+
 </body>
+
 </html>
