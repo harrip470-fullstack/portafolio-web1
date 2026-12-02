@@ -1,0 +1,512 @@
+
+/* Paleta de colores */
+
+:root {
+    --fondo: #eaece6;
+    --verde: #273a32;
+    --oliva: #d3dca8;
+    --terracota: #dfb399;
+    --blanco: #fffefa;
+    --texto: #292923;
+    --gris: #62685f;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: var(--fondo);
+    color: var(--texto);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Navegacion */
+
+.cabecera {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 105px;
+    gap: 20px;
+}
+
+.marca {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -2px;
+    color: var(--verde);
+}
+
+.marca span {
+    color: #a95739;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.menu a {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    color: #a95739;
+}
+
+/* Distribucion de bloques */
+
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 18px;
+    padding-bottom: 30px;
+}
+
+.bloque {
+    padding: 32px;
+    border-radius: 25px;
+    min-width: 0;
+    transition: transform 0.25s ease;
+}
+
+.bloque:hover {
+    transform: translateY(-4px);
+}
+
+.etiqueta {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.parte-superior {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.flecha {
+    font-size: 27px;
+    line-height: 1;
+}
+
+/* Bloque principal */
+
+.presentacion {
+    grid-column: span 8;
+    background-color: var(--verde);
+    color: var(--blanco);
+    padding: 42px;
+    min-height: 420px;
+}
+
+.presentacion .etiqueta {
+    color: var(--oliva);
+}
+
+.presentacion h1 {
+    font-size: clamp(45px, 6vw, 82px);
+    font-weight: 800;
+    letter-spacing: -4px;
+    line-height: 0.99;
+    margin: 30px 0;
+}
+
+.presentacion h1 span {
+    color: var(--oliva);
+}
+
+.descripcion {
+    max-width: 480px;
+    color: #c5d4c5;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* Informacion academica */
+
+.academia {
+    grid-column: span 4;
+    background-color: var(--oliva);
+    color: var(--verde);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 22px;
+}
+
+.simbolo-academico {
+    font-family: Consolas, monospace;
+    font-size: 40px;
+    font-weight: bold;
+    letter-spacing: -4px;
+}
+
+.numero {
+    font-size: 85px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -5px;
+    margin-bottom: 10px;
+}
+
+.academia h2 {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.academia p:not(.numero) {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.linea {
+    height: 1px;
+    background-color: #a5ae80;
+}
+
+.universidad {
+    font-weight: 600;
+}
+
+/* Tarjetas de estudiantes */
+
+.estudiante {
+    grid-column: span 6;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-height: 325px;
+}
+
+.harrison {
+    background-color: var(--terracota);
+}
+
+.andrea {
+    background-color: var(--blanco);
+}
+
+.iniciales {
+    font-size: 76px;
+    font-weight: 800;
+    letter-spacing: -7px;
+    line-height: 1;
+    color: var(--verde);
+}
+
+.estudiante h2 {
+    font-size: clamp(22px, 3vw, 32px);
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+}
+
+.estudiante p {
+    font-size: 14px;
+    margin-bottom: 0;
+    color: #45483f;
+}
+
+.estudiante .boton {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+/* Botones */
+
+.boton {
+    display: inline-block;
+    padding: 12px 23px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 40px;
+    transition: background-color 0.2s,
+                color 0.2s;
+}
+
+.boton-claro {
+    color: var(--blanco);
+    border: 1px solid #819587;
+}
+
+.boton-claro:hover {
+    background-color: var(--oliva);
+    color: var(--verde);
+}
+
+.boton-oscuro {
+    background-color: var(--verde);
+    color: var(--blanco);
+}
+
+.boton-oscuro:hover {
+    background-color: #405d4d;
+    color: white;
+}
+
+/* Tecnologias */
+
+.tecnologias {
+    grid-column: span 8;
+    background-color: var(--blanco);
+}
+
+.tecnologias .etiqueta {
+    color: var(--gris);
+}
+
+.tecnologias h2 {
+    font-size: 29px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin: 15px 0 22px;
+}
+
+.tecnologias p:not(.etiqueta) {
+    color: var(--gris);
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.lista-tecnologias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.lista-tecnologias span {
+    background-color: var(--fondo);
+    padding: 10px 15px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.punto {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.punto.html {
+    background-color: #e34f26;
+}
+
+.punto.css {
+    background-color: #264de4;
+}
+
+.punto.javascript {
+    background-color: #d4b700;
+}
+
+.punto.bootstrap {
+    background-color: #7952b3;
+}
+
+.punto.git {
+    background-color: #f05032;
+}
+
+.punto.github {
+    background-color: #24292e;
+}
+
+/* Repositorio */
+
+.repositorio {
+    grid-column: span 4;
+    background-color: var(--verde);
+    color: var(--blanco);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.repositorio:hover {
+    color: var(--blanco);
+    background-color: #344c3f;
+}
+
+.repositorio .etiqueta {
+    color: var(--oliva);
+}
+
+.repositorio h2 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.repositorio p {
+    color: #c5d4c5;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Accesibilidad */
+
+a:focus-visible {
+    outline: 3px solid #a95739;
+    outline-offset: 5px;
+}
+
+/* Pie de pagina */
+
+.pie-pagina {
+    border-top: 1px solid #c5c9bf;
+    padding: 28px 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    font-size: 13px;
+    color: var(--gris);
+}
+
+.pie-pagina strong {
+    color: var(--verde);
+}
+
+.pie-pagina p {
+    margin: 5px 0 0;
+}
+
+.pie-derecho {
+    text-align: right;
+}
+
+/* Adaptacion a tablets */
+
+@media (max-width: 900px) {
+
+    .bloque {
+        padding: 25px;
+    }
+
+    .presentacion {
+        padding: 30px;
+    }
+
+    .presentacion h1 {
+        font-size: 58px;
+        letter-spacing: -3px;
+    }
+
+    .numero {
+        font-size: 65px;
+    }
+
+    .estudiante h2 {
+        font-size: 25px;
+    }
+}
+
+/* Adaptacion a celulares */
+
+@media (max-width: 650px) {
+
+    .contenedor {
+        width: 92%;
+    }
+
+    .cabecera {
+        min-height: 80px;
+    }
+
+    .marca {
+        font-size: 25px;
+    }
+
+    .menu {
+        gap: 14px;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+
+    .bento-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .bloque {
+        grid-column: 1 / -1;
+        border-radius: 20px;
+    }
+
+    .presentacion {
+        min-height: auto;
+        padding: 30px 25px;
+    }
+
+    .presentacion h1 {
+        font-size: 48px;
+    }
+
+    .academia {
+        gap: 20px;
+    }
+
+    .estudiante {
+        min-height: 290px;
+    }
+
+    .iniciales {
+        font-size: 65px;
+    }
+
+    .pie-pagina {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .pie-derecho {
+        text-align: left;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .bloque,
+    .boton {
+        transition: none;
+    }
+
+    .bloque:hover {
+        transform: none;
+    }
+}
