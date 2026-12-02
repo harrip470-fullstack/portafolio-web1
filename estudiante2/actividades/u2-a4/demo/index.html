@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--Etiqueta style para colocar reglas CSS-->
+    <style>
+        table {
+            background-color: hotpink;
+        }
+
+        input {
+            color: darkorchid;
+            background-color: lightpink;
+        }
+
+        /*selector por identificador*/
+        /*Se define el atributo en la*/
+        #title1 {
+            background-color: darkorchid;
+            color: aliceblue;
+        }
+
+        #title2 {
+            background-color: cornflowerblue;
+            color: aliceblue;
+        }
+
+        #Poema1 {
+            color: aliceblue;
+        }
+
+        #selector1 {
+            color: aliceblue;
+        }
+
+        /*Selector por clase*/
+        /*Se define el atributo class en la etiqueta y seleccionamos con el simbolo .*/
+        .llaves{
+            color: rgb(165, 50, 231);
+        }
+        .clase{
+            color: aliceblue;
+        }
+        #hola{
+        background-color: deeppink;
+        }
+        .tiempo{
+            background-color: cornflowerblue;
+        }
+        textarea{
+            background-color: palevioletred;
+        }
+    </style>
+</head>
+
+<body>
+    <!--CSS en el html-->
+    <!--
+    1:Utilizando el atributo style
+    2:Utilizando la etiqueta style
+    -->
+    <h2 style="color: rgb(145, 67, 218); background-color: darksalmon;">Incluyendo CSS al html</h2>
+    <h3 style="color: darksalmon; background-color: rgb(145, 87, 199);">Tabla de poemas</h3>
+    <table border="1">
+        <tr>
+            <td id="title1">
+                Poemas</td>
+            <td id="title2">
+                Selector</td>
+        </tr>
+        <tr>
+            <td id="Poema1">
+                El amor, rodeado casi siempre por un antojo
+                de olvido, avanza resuelto hacia las trampas
+                creadas para cazar osos con piel de leopardo
+                y serpientes con plumas de cóndor.
+                Y el amor sobrevive a las heridas y ruge,
+                voladora, la envidia de los venenosos.
+
+            </td>
+            <td id="selector1">
+                Selector por id (Poema1)
+            </td>
+        </tr>
+        <tr>
+            <td class="llaves">
+                Cuando me miras
+                mis ojos son llaves,
+                el muro tiene secretos,
+                mi temor palabras, poemas.
+                Sólo tú haces de mi memoria
+                una viajera fascinada,
+                un fuego incesante.</td>
+            <td class="clase">
+                Selector por clase (llaves)
+            </td>
+        </tr>
+    </table> <br>
+    <table border="1">
+        <tr>
+            <td>1</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>2</td>
+        </tr>
+    </table><br>
+    <input type="text" value="Texto Ejemplo"> <br>
+    <input type="text" value="Otro Input"><br>
+    <input type="text" value="Otro Input">
+
+    <h3>Formulario</h3>
+    Contraseña <br>
+    <input  type="password" id="hola"> <br><br>
+    Tiempo <br>
+    <input type="time" class="tiempo" > <br><br>
+    <textarea name="" id=""></textarea>
+
+
+</body>
+
+</html>

@@ -1,0 +1,79 @@
+/* ===== EJEMPLOS DE COLOR ===== */
+
+/* Contenedor que pone las cajas una al lado de otra */
+.fila {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* Estilo común de todas las cajas */
+.caja {
+  width: 150px;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+}
+
+
+.nombre { background-color: pink; }
+.hex    { background-color: #F8C8DC; }
+.rgb    { background-color: rgb(189, 224, 254); }
+.hsl    { background-color: hsl(130, 45%, 83%); }
+.rgba   { background-color: rgba(139, 108, 199, 0.4); }  
+
+/* 2. Paleta pastel */
+.rosa     { background-color: #F8C8DC; }
+.durazno  { background-color: #FFD8BE; }
+.amarillo { background-color: #FFF1B5; }
+.menta    { background-color: #C1E7C8; }
+.celeste  { background-color: #BDE0FE; }
+.lavanda  { background-color: #D7C4F0; }
+
+
+.texto-color {
+  color: #E07AA5;               
+  font-weight: bold;
+}
+
+.con-fondo {
+  background-color: #C1E7C8;    
+  padding: 10px;
+}
+
+.con-borde {
+  border: 3px solid #D7C4F0;   
+  padding: 10px;
+}
+
+/* 4. Degradado */
+.degradado {
+  background: linear-gradient(to right, #F8C8DC, #FFF1B5, #BDE0FE);
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* 5. Contraste */
+.mal {
+  color: white;                 /* blanco sobre pastel = poco contraste */
+}
+
+/* 6. Botón que cambia de color */
+.boton {
+  background-color: #BDE0FE;
+  color: #3D3552;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 25px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  cursor: pointer;             
+}
+
+.boton:hover {                  /* :hover = cuando el mouse está encima */
+  background-color: #4A8FD6;
+  color: white;
+}

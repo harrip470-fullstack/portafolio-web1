@@ -1,0 +1,48 @@
+
+.iconos i {
+  font-size: 40px;
+  color: #8B6CC7;              
+  margin-right: 20px;
+}
+
+
+.estrellas i {
+  color: #E0B32F;
+  margin-right: 15px;
+}
+
+
+.boton {
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  color: #3D3552;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.rosa    { background-color: #F8C8DC; }
+.menta   { background-color: #C1E7C8; }
+.celeste { background-color: #BDE0FE; }
+
+
+.redes a {
+  font-size: 30px;
+  color: #3D3552;
+  margin-right: 15px;
+}
+
+.redes a:hover {               
+  color: #E07AA5;
+}
+
+
+.emojis {
+  font-size: 40px;
+}
+
+img {
+  vertical-align: middle;       
+}

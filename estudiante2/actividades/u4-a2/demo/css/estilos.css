@@ -1,0 +1,253 @@
+/* =========================================================
+   estilos.css — Hoja de estilos única del sitio
+   Perfil profesional: Carlos Andrés Pérez Eulate, M.Sc.
+   ========================================================= */
+
+/* ---------- Variables (tema claro) ---------- */
+:root {
+  --color-primario: #0b3d5c;   /* azul acero */
+  --color-acento:   #e07a1f;   /* naranja de obra */
+  --color-fondo:    #f5f7fa;
+  --color-texto:    #1f2933;
+  --color-tarjeta:  #ffffff;
+  --color-borde:    #d9e2ec;
+  --tam-base: 16px;
+}
+
+/* ---------- Tema oscuro: se activa agregando la clase .tema-oscuro al <body> desde JS ---------- */
+body.tema-oscuro {
+  --color-fondo:   #12181f;
+  --color-texto:   #e4e7eb;
+  --color-tarjeta: #1c252e;
+  --color-borde:   #33414f;
+}
+
+html { font-size: var(--tam-base); scroll-behavior: smooth; }
+
+body {
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  line-height: 1.6;
+  transition: background .3s, color .3s;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+main { flex: 1; }
+
+/* Títulos con Poppins */
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+  font-family: "Poppins", "Segoe UI", system-ui, sans-serif;
+  letter-spacing: -.01em;
+}
+main h2 { color: var(--color-primario); font-weight: 600; }
+body.tema-oscuro main h2 { color: #7cc4f0; }
+
+/* ---------- Navegación ---------- */
+.navbar-perfil {
+  background: rgba(11, 61, 92, .95);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 2px 12px rgba(0,0,0,.15);
+}
+.navbar-perfil .navbar-brand { letter-spacing: .02em; }
+.navbar-perfil .nav-link { color: rgba(255,255,255,.8); }
+.navbar-perfil .nav-link:hover { color: #fff; }
+.navbar-perfil .nav-link.activo {
+  color: #fff;
+  border-bottom: 3px solid var(--color-acento);
+  font-weight: 600;
+}
+
+/* ---------- Encabezado de cada página ---------- */
+.encabezado {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--color-primario), #145a85);
+  color: #fff;
+  padding: 3rem 0 2.5rem;
+}
+.encabezado .container { position: relative; z-index: 1; }
+.encabezado h1 { font-weight: 700; }
+.encabezado .subtitulo { opacity: .85; }
+/* Línea naranja inferior, común a todos los encabezados */
+.encabezado::after {
+  content: "";
+  position: absolute; left: 0; right: 0; bottom: 0;
+  height: 4px;
+  background: var(--color-acento);
+}
+
+/* Ícono grande decorativo a la derecha (distinto en cada página) */
+.icono-encabezado {
+  position: absolute;
+  right: 4%; top: 50%;
+  transform: translateY(-50%) rotate(-12deg);
+  font-size: 9rem;
+  line-height: 1;
+  opacity: .12;
+  pointer-events: none;
+}
+@media (max-width: 767px) { .icono-encabezado { font-size: 6rem; right: -1rem; } }
+
+/* Fondo propio de cada página para evitar encabezados idénticos */
+.encabezado-perfil {            /* cuadrícula tipo plano de ingeniería */
+  background:
+    linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px) 0 0 / 28px 28px,
+    linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px) 0 0 / 28px 28px,
+    linear-gradient(135deg, #0b3d5c, #1d6fa3);
+}
+.encabezado-experiencia {       /* franjas diagonales */
+  background:
+    repeating-linear-gradient(45deg, rgba(255,255,255,.05) 0 14px, transparent 14px 28px),
+    linear-gradient(135deg, #0b3d5c, #0f4c70);
+}
+.encabezado-formacion {         /* puntos */
+  background:
+    radial-gradient(rgba(255,255,255,.14) 1.5px, transparent 1.5px) 0 0 / 22px 22px,
+    linear-gradient(135deg, #123a5a, #2b5c8a);
+}
+.encabezado-proyectos {         /* degradado hacia el color de acento */
+  background: linear-gradient(120deg, #0b3d5c 0%, #145a85 55%, #b8601a 100%);
+}
+.encabezado-referencias {       /* círculos suaves */
+  background:
+    radial-gradient(circle at 15% 120%, rgba(224,122,31,.35) 0 25%, transparent 26%),
+    radial-gradient(circle at 85% -20%, rgba(255,255,255,.12) 0 30%, transparent 31%),
+    linear-gradient(135deg, #0b3d5c, #145a85);
+}
+
+/* Portada de la página de inicio */
+.encabezado-inicio {
+  background:
+    radial-gradient(circle at 85% 20%, rgba(224,122,31,.30), transparent 40%),
+    linear-gradient(135deg, #082c43, #145a85);
+  padding: 3.5rem 0;
+}
+.encabezado-inicio h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); }
+.encabezado-inicio .saludo {
+  color: #ffc58f;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  font-size: .9rem;
+}
+.chip-encabezado {
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.25);
+  font-weight: 500;
+  padding: .5em .8em;
+}
+
+/* ---------- Tarjetas genéricas que respetan el tema ---------- */
+.tarjeta {
+  background: var(--color-tarjeta);
+  border: 1px solid var(--color-borde);
+  border-radius: 1rem;
+  color: var(--color-texto);
+  box-shadow: 0 4px 18px rgba(15, 40, 60, .06);
+}
+.card { border-radius: 1rem; overflow: hidden; box-shadow: 0 4px 18px rgba(15, 40, 60, .06); }
+.list-group { border-radius: .75rem; }
+.btn { border-radius: .6rem; }
+.table-responsive { border-radius: .75rem; }
+
+/* ---------- Aparición al hacer scroll (clases agregadas desde main.js) ---------- */
+.revelar {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity .6s ease, transform .6s ease, box-shadow .2s;
+}
+.revelar.aparecido { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .revelar { opacity: 1; transform: none; transition: none; }
+}
+body.tema-oscuro .card,
+body.tema-oscuro .list-group-item,
+body.tema-oscuro .accordion-item,
+body.tema-oscuro .accordion-button,
+body.tema-oscuro .modal-content {
+  background: var(--color-tarjeta);
+  color: var(--color-texto);
+  border-color: var(--color-borde);
+}
+body.tema-oscuro .table { --bs-table-bg: var(--color-tarjeta); --bs-table-color: var(--color-texto); }
+body.tema-oscuro .text-muted { color: #9aa5b1 !important; }
+
+/* ================= INICIO (datos personales) ================= */
+.foto-perfil {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid #fff;
+  box-shadow: 0 8px 24px rgba(0,0,0,.2);
+  transition: transform .3s, border-radius .3s;
+}
+.foto-perfil.ampliada { transform: scale(1.15); border-radius: 1rem; }
+
+.dato-contacto i { color: var(--color-acento); width: 1.5rem; }
+.copiado { background: #d1fae5 !important; transition: background .3s; }
+
+/* ================= PERFIL ================= */
+.banner-perfil { width: 100%; height: auto; border-radius: .75rem; }
+.texto-extra { display: none; }
+.texto-extra.visible { display: block; }
+.barra-habilidad .progress-bar { width: 0; transition: width 1.2s ease; background: var(--color-primario); }
+.cita {
+  border-left: 5px solid var(--color-acento);
+  padding: .75rem 1.25rem;
+  font-style: italic;
+  background: var(--color-tarjeta);
+}
+
+/* ================= EXPERIENCIA (línea de tiempo) ================= */
+.linea-tiempo { position: relative; padding-left: 2rem; }
+.linea-tiempo::before {
+  content: "";
+  position: absolute;
+  left: .55rem; top: 0; bottom: 0;
+  width: 3px;
+  background: var(--color-acento);
+}
+.hito { position: relative; margin-bottom: 1.75rem; }
+.hito::before {
+  content: "";
+  position: absolute;
+  left: -1.85rem; top: .4rem;
+  width: 1rem; height: 1rem;
+  border-radius: 50%;
+  background: var(--color-primario);
+  border: 3px solid var(--color-acento);
+}
+.hito.resaltado .tarjeta { border-color: var(--color-acento); box-shadow: 0 0 0 3px rgba(224,122,31,.25); }
+
+/* ================= FORMACIÓN ================= */
+.tabla-formacion th[data-orden] { cursor: pointer; user-select: none; }
+.tabla-formacion th[data-orden]:hover { text-decoration: underline; }
+.fila-oculta { display: none; }
+.icono-grande { font-size: 3rem; color: var(--color-primario); }
+body.tema-oscuro .icono-grande { color: #7cc4f0; }
+
+/* ================= PROYECTOS ================= */
+.tarjeta-proyecto img { height: 160px; object-fit: cover; }
+.tarjeta-proyecto { transition: transform .2s, box-shadow .2s; }
+.tarjeta-proyecto.revelar { transition: opacity .6s ease, transform .3s ease, box-shadow .2s; }
+.tarjeta-proyecto:hover { transform: translateY(-6px); box-shadow: 0 14px 30px rgba(0,0,0,.18); }
+.btn-filtro.activo { background: var(--color-primario); color: #fff; }
+
+/* ================= REFERENCIAS ================= */
+.referencia { border-left: 6px solid var(--color-primario); }
+.referencia.nueva { animation: aparecer .6s ease; border-left-color: var(--color-acento); }
+@keyframes aparecer { from { opacity: 0; transform: translateX(-20px); } to { opacity: 1; transform: none; } }
+
+/* ---------- Pie de página ---------- */
+footer { background: var(--color-primario); color: rgba(255,255,255,.85); }
+
+/* ---------- Botón "volver arriba" (se muestra con JS al hacer scroll) ---------- */
+#btnArriba {
+  position: fixed; right: 1.25rem; bottom: 1.25rem;
+  display: none;
+  z-index: 1000;
+}
+#btnArriba.mostrar { display: inline-block; }

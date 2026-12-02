@@ -1,0 +1,35 @@
+/* ===== EJEMPLOS DE TIPOGRAFÍA ===== */
+
+/* 1. Tipos de letra (font-family) */
+.serif   { font-family: 'Playfair Display', Georgia, serif; }
+.sans    { font-family: 'Poppins', Arial, sans-serif; }
+.mono    { font-family: 'Courier New', monospace; }
+.cursiva { font-family: 'Dancing Script', cursive; font-size: 26px; }
+
+.serif, .sans, .mono {
+  font-size: 22px;
+}
+
+/* 2. Tamaño de letra (font-size) */
+.chico  { font-size: 14px; }
+.normal { font-size: 18px; }
+.grande { font-size: 32px; }
+
+
+.delgada, .regular, .negrita, .gruesa {
+  font-family: 'Poppins', sans-serif;
+  font-size: 22px;
+  margin: 5px 0;
+}
+
+.delgada { font-weight: 300; }
+.regular { font-weight: 400; }
+.negrita { font-weight: 700; }
+.gruesa  { font-weight: 900; }
+
+/* 4. Otros estilos de texto */
+.italica    { font-style: italic; }
+.mayusculas { text-transform: uppercase; }
+.subrayado  { text-decoration: underline; }
+.espaciado  { letter-spacing: 5px; }
+.centrado   { text-align: center; background-color: #FFF1B5; padding: 10px; }

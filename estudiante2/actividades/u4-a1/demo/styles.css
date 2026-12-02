@@ -1,0 +1,257 @@
+/* ============================================================
+   ESTILOS: Buscador de Hechizos de Hogwarts
+   Archivo CSS separado del HTML y del JS.
+   ============================================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #1b1b2f;
+  margin: 0;
+  padding: 40px 16px;
+  display: flex;
+  justify-content: center;
+}
+
+.contenedor {
+  background: #f3ead7;
+  width: 100%;
+  max-width: 560px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+  padding: 24px 32px 28px;
+  border: 3px solid #7a5c2e;
+}
+
+/* ---------- Encabezado ---------- */
+
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+#titulo {
+  text-align: center;
+  color: #740001;
+  cursor: pointer;
+  transition: color 0.2s ease;
+  margin: 0;
+}
+
+.subtitulo {
+  text-align: center;
+  color: #5c4a2e;
+  margin-top: 4px;
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+}
+
+/* ---------- Buscador ---------- */
+
+#buscador {
+  display: block;
+  width: 100%;
+  font-family: inherit;
+  font-size: 0.95rem;
+  padding: 10px 14px;
+  margin-bottom: 14px;
+  border: 1px solid #d8c6a0;
+  border-radius: 8px;
+  background: #fffaf0;
+}
+
+#buscador:focus {
+  outline: 2px solid #c9a227;
+}
+
+/* ---------- Contadores y estadisticas ---------- */
+
+#contador {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #3c2f1a;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.stats-categorias {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #5c4a2e;
+  margin-bottom: 16px;
+}
+
+/* ---------- Filtros ---------- */
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 18px;
+  font-size: 0.88rem;
+}
+
+.filtros label {
+  cursor: pointer;
+  color: #3c2f1a;
+}
+
+/* ---------- Lista de hechizos ---------- */
+
+ul#lista-hechizos {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.hechizo {
+  background: #fffaf0;
+  border: 1px solid #d8c6a0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  animation: aparecer 0.25s ease;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.hechizo .fila-principal {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hechizo .icono {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
+
+.hechizo .info {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.hechizo .nombre {
+  font-weight: 600;
+  color: #2b2d42;
+}
+
+.hechizo .efecto {
+  font-size: 0.78rem;
+  color: #7a6a4e;
+}
+
+.hechizo .categoria {
+  font-size: 0.68rem;
+  padding: 3px 9px;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.categoria.encantamientos { background: #a9790f; }
+.categoria.defensa        { background: #2452a1; }
+.categoria.utilidad       { background: #2f7d44; }
+
+.btn-eliminar {
+  margin-left: auto;
+  border: none;
+  background: transparent;
+  color: #a35050;
+  font-size: 1rem;
+  cursor: pointer;
+  line-height: 1;
+  padding: 4px 6px;
+  border-radius: 6px;
+}
+
+.btn-eliminar:hover {
+  background: #f3dcdc;
+}
+
+/* El detalle extra solo se ve cuando la tarjeta esta "expandida" */
+.hechizo .detalle {
+  display: none;
+  margin: 8px 0 0;
+  padding-top: 8px;
+  border-top: 1px dashed #e3d4b0;
+  font-size: 0.8rem;
+  color: #5c4a2e;
+}
+
+.hechizo.expandido .detalle {
+  display: block;
+}
+
+/* ---------- Formulario: agregar hechizo ---------- */
+
+.agregar {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px dashed #d8c6a0;
+}
+
+.agregar h2 {
+  font-size: 0.95rem;
+  color: #3c2f1a;
+  margin: 0 0 10px;
+  text-align: center;
+}
+
+.agregar-controles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.agregar-controles input,
+.agregar-controles select,
+.agregar-controles button {
+  font-family: inherit;
+  font-size: 0.85rem;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #d8c6a0;
+}
+
+.agregar-controles input {
+  flex: 1 1 160px;
+}
+
+.agregar-controles button {
+  background: #740001;
+  color: #f3ead7;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+
+.agregar-controles button:hover {
+  background: #5c0001;
+}
+
+/* ---------- Pie ---------- */
+
+.footer {
+  text-align: center;
+  font-size: 0.7rem;
+  color: #8a7a5c;
+  margin-top: 18px;
+  margin-bottom: 0;
+}
