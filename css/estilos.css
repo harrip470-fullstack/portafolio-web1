@@ -1,0 +1,189 @@
+
+:root {
+    --fondo: #10141c;
+    --panel: #1a2230;
+    --texto: #f1f5f9;
+    --secundario: #a4afbf;
+    --acento: #38bdf8;
+    --borde: #2c394c;
+}
+
+body {
+    background-color: var(--fondo);
+    color: var(--texto);
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    background-color: #151b26;
+    border-bottom: 1px solid var(--borde);
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.hero {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #10141c, #172b40);
+    border-bottom: 1px solid var(--borde);
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: bold;
+    max-width: 800px;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: var(--acento);
+}
+
+.etiqueta {
+    color: var(--acento);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.descripcion {
+    color: var(--secundario);
+    max-width: 650px;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.titulo-seccion {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.tarjeta-estudiante {
+    background-color: var(--panel);
+    border: 1px solid var(--borde);
+    padding: 35px;
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.tarjeta-estudiante:hover {
+    transform: translateY(-5px);
+    border-color: var(--acento);
+}
+
+.avatar {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #263e55;
+    color: var(--acento);
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.btn-primary {
+    background-color: #0284c7;
+    border-color: #0284c7;
+    padding: 12px 24px;
+}
+
+.tecnologias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.tecnologias span {
+    background-color: var(--panel);
+    border: 1px solid var(--borde);
+    border-radius: 6px;
+    padding: 10px 20px;
+}
+
+footer {
+    background-color: #0b0f16;
+    border-top: 1px solid var(--borde);
+    color: var(--secundario);
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+@media (max-width: 576px) {
+    .hero {
+        padding: 60px 0;
+    }
+
+    .tarjeta-estudiante {
+        padding: 25px;
+    }
+}
+
+/* Tarjetas de actividades */
+
+.tarjeta-actividad {
+    background-color: var(--panel);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s;
+}
+
+.tarjeta-actividad:hover {
+    transform: translateY(-5px);
+    border-color: var(--acento);
+}
+
+.vista-previa {
+    height: 210px;
+    background-color: #10141c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--secundario);
+    overflow: hidden;
+}
+
+.vista-previa img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.contenido-actividad {
+    padding: 22px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.contenido-actividad h3 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.contenido-actividad p:not(.etiqueta) {
+    color: var(--secundario);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.contenido-actividad .d-flex {
+    margin-top: auto;
+    padding-top: 10px;
+}
